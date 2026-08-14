@@ -1,0 +1,1118 @@
+{
+  "ambito": "autonomico",
+  "jornada": {
+    "articulo": "Art. 14",
+    "horas_anuales": 1800,
+    "horas_semanales": 40,
+    "distribucion_irregular": true
+  },
+  "convenio": "Convenio Colectivo del Sector de Hostelería y Actividades Turísticas de la Comunidad de Madrid",
+  "vigencia": {
+    "fin": "2025",
+    "inicio": "2023",
+    "prorroga_automatica": true
+  },
+  "vacaciones": {
+    "articulo": "Art. 18",
+    "dias_naturales": 30
+  },
+  "horas_extra": {
+    "articulo": "Art. 15",
+    "maximo_anual": 0,
+    "precio_fijo_hora": 0,
+    "compensacion_descanso": true,
+    "recargo_laborable_pct": 100
+  },
+  "complementos": [
+    {
+      "tipo": "otro",
+      "valor": 0,
+      "nombre": "Complemento personal de porcentaje de servicio",
+      "articulo": "Disposición Transitoria Primera",
+      "condicion": "Solo para trabajadores que percibían porcentaje de servicio hasta 2004",
+      "excepcion": "",
+      "base_calculo": "Según fórmula liquidatoria Disposición Transitoria Primera"
+    },
+    {
+      "tipo": "porcentaje",
+      "valor": 50,
+      "nombre": "Complemento personal de antigüedad consolidada",
+      "articulo": "Disposición Transitoria Segunda",
+      "condicion": "Trabajadores con relación laboral antes del 03/06/1997 que hayan consolidado tramos",
+      "excepcion": "",
+      "base_calculo": "Salario fijo o garantizado"
+    },
+    {
+      "tipo": "porcentaje",
+      "valor": 1,
+      "nombre": "Nocturnidad 22:00h a 0:00h",
+      "articulo": "Art. 27",
+      "condicion": "Horas trabajadas entre 22:00h y 0:00h",
+      "excepcion": "",
+      "base_calculo": "Salario Base / (4 x 40)"
+    },
+    {
+      "tipo": "porcentaje",
+      "valor": 25,
+      "nombre": "Nocturnidad 0:00h a 8:00h",
+      "articulo": "Art. 27",
+      "condicion": "Horas trabajadas entre 0:00h y 8:00h",
+      "excepcion": "",
+      "base_calculo": "Salario Base / (4 x 40)"
+    },
+    {
+      "tipo": "porcentaje",
+      "valor": 25,
+      "nombre": "Nocturnidad jornada completa nocturna",
+      "articulo": "Art. 27",
+      "condicion": "5 o más horas entre 22:00h y 8:00h",
+      "excepcion": "",
+      "base_calculo": "Salario Base / (4 x 40)"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 57.82,
+      "nombre": "Manutención",
+      "articulo": "Art. 28",
+      "condicion": "Trabajadores en establecimientos con servicio de restaurante y/o elaboren comidas, jornada coincidente con horario de comidas/cenas",
+      "excepcion": "Establecimientos que no elaboran comidas y/o no tengan servicio de restaurante",
+      "base_calculo": "Mensual"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 191.22,
+      "nombre": "Plus Convenio (trabajadores con relación laboral antes del 15/06/2019)",
+      "articulo": "Art. 29",
+      "condicion": "Trabajadores con relación laboral antes del 15/06/2019",
+      "excepcion": "",
+      "base_calculo": "Mensual durante 11 meses"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 191.22,
+      "nombre": "Plus Convenio (trabajadores con relación laboral después del 15/06/2019)",
+      "articulo": "Art. 29",
+      "condicion": "Trabajadores con relación laboral después del 15/06/2019",
+      "excepcion": "No se abona en vacaciones, gratificaciones extraordinarias ni complemento de permanencia",
+      "base_calculo": "Mensual durante 11 meses, proporcional a jornada trabajada"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 0,
+      "nombre": "Complemento por permanencia",
+      "articulo": "Art. 30",
+      "condicion": "58 años o más y 10 años de antigüedad en la empresa",
+      "excepcion": "Empresas que mantengan indemnizaciones por jubilación o seguros/planes de pensiones",
+      "base_calculo": "Salario base + antigüedad consolidada"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 20,
+      "nombre": "Plus Compensatorio de Formación",
+      "articulo": "Art. 31",
+      "condicion": "Empresa no acredita participación en formación antes del 31/12 de cada año",
+      "excepcion": "No se abona si empresa acredita formación o trabajador rechaza formación sin causa justificada",
+      "base_calculo": "Mensual (240 euros anuales)"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 56.25,
+      "nombre": "Quebranto de Moneda",
+      "articulo": "Disposición Transitoria Tercera",
+      "condicion": "Cajero/a y auxiliares de caja que suplen faltas de caja",
+      "excepcion": "",
+      "base_calculo": "Mensual"
+    }
+  ],
+  "nombre_corto": "Hostelería Madrid",
+  "periodo_prueba": [
+    {
+      "articulo": "Art. 8",
+      "duracion": "Según legislación vigente y Acuerdo Laboral de Ámbito Estatal para el Sector de Hostelería",
+      "tipo_trabajador": "General"
+    }
+  ],
+  "codigo_convenio": "28002085011981",
+  "notas_extraccion": [
+    "El convenio establece diferentes tablas salariales según el sistema retributivo: salario base mensual (Anexo I) o sistema de porcentaje de servicio (Anexo III). Se han extraído los salarios del Anexo I para 2025.",
+    "El mapeo de establecimientos se basa en la clasificación de la sección tercera (A/B/C) y catering (D). Otras secciones del convenio (cafeterías, bares, casinos, etc.) tienen clasificaciones propias que no se han incluido en el mapeo general.",
+    "El complemento de permanencia se abona completo en marzo de cada año a trabajadores de 58 años o más con 10 años de antigüedad.",
+    "El plus convenio tiene condiciones de devengo diferentes según la fecha de inicio de la relación laboral (antes o después del 15/06/2019).",
+    "Las horas extraordinarias pueden compensarse con descanso a razón de 1,5 horas por cada hora extra trabajada.",
+    "El convenio incluye múltiples disposiciones transitorias sobre adaptación salarial, antigüedad consolidada y sistemas de porcentaje de servicio que afectan a trabajadores con relación laboral anterior a fechas específicas.",
+    "La jornada puede flexibilizarse con condiciones diferentes según el tamaño del centro de trabajo (50 o más trabajadores vs. menos de 50).",
+    "El descanso semanal es de dos días, pudiendo ser ininterrumpidos o no según el tamaño del centro y otras condiciones específicas.",
+    "Existen categorías profesionales específicas para el sector catering con niveles retributivos propios (II-C, III-A, III-B)."
+  ],
+  "valores_posibles": {
+    "tipo_contrato": [
+      "indefinido",
+      "temporal",
+      "fijo discontinuo",
+      "formacion",
+      "practicas",
+      "tiempo parcial"
+    ],
+    "turno_trabajo": [
+      "manana",
+      "tarde",
+      "noche",
+      "rotativo",
+      "partido",
+      "continuado"
+    ],
+    "jornada_laboral": ["completa", "parcial"],
+    "antiguedad_empresa": [
+      "0-3 años",
+      "3-6 años",
+      "6-9 años",
+      "9-14 años",
+      "14-19 años",
+      "19-24 años",
+      "24-30 años",
+      "más de 30 años"
+    ],
+    "tipo_establecimiento": ["Clase A", "Clase B", "Clase C", "Clase D"],
+    "categoria_profesional": [
+      "Jefe/a de Administración",
+      "Jefe/a Comercial",
+      "Jefe/a de Primera de Casinos",
+      "Jefe/a de Cocina",
+      "Jefe/a de Catering",
+      "Jefe/a de Restaurante o Sala",
+      "Jefe/a de Operaciones Catering",
+      "Jefe/a de Servicios de Catering",
+      "Jefe/a de Servicios Técnicos",
+      "Segundo/a Jefe/a de Cocina",
+      "Segundo/a Jefe/a de Restaurante o Sala",
+      "Jefe/a de Partida",
+      "Repostero/a de Catering",
+      "Jefe/a de Sala de Catering",
+      "Supervisor/a de Catering",
+      "Jefe/a de Sector",
+      "Sumiller",
+      "Barman/Barwoman",
+      "Oficial/a de Repostero/a de Catering",
+      "Cocinero/a de Catering",
+      "Jefe/a de Equipo de Catering",
+      "Recepcionista",
+      "Administrativo/a",
+      "Relaciones Públicas",
+      "Comercial",
+      "Oficial/a de Primera de Casinos",
+      "Cocinero/a",
+      "Repostero/a",
+      "Encargado/a de Economato",
+      "Camarero/a",
+      "Conductor/a de Equipo de Catering",
+      "Ayudante de Supervisor/a",
+      "Encargado/a de Sección o Turno",
+      "Lencero/a",
+      "Planchador/a",
+      "Lavandero/a",
+      "Especialista de Mantenimiento y Servicios",
+      "Ayudante de Equipo de Catering",
+      "Ayudante de Recepción",
+      "Ayudante Administrativo",
+      "Telefonista",
+      "Oficial/a de Segunda de Casinos",
+      "Ayudante de Economato",
+      "Ayudante de Cocina",
+      "Preparador/a o Montador/a de Catering",
+      "Ayudante de Camarero/a",
+      "Repartidor",
+      "Portero/a",
+      "Aparcacoches",
+      "Vigilante",
+      "Botones",
+      "Cobrador/a",
+      "Taquillero/a",
+      "Guardarropa",
+      "Auxiliar de Oficina",
+      "Auxiliar de Recepción",
+      "Auxiliar de Casinos",
+      "Aspirante de Casinos",
+      "Auxiliar de Cocina y Economato",
+      "Auxiliar de Preparación / Montaje de Catering",
+      "Auxiliar de Limpieza",
+      "Auxiliar de Mantenimiento y Servicios"
+    ]
+  },
+  "tablas_salariales": {
+    "num_pagas": 14,
+    "pagas_extra": 2,
+    "ano_referencia": "2025",
+    "revision_salarial": "2023: 6% desde 01/07/2023; 2024: 5% desde 01/01/2024; 2025: 4% desde 01/01/2025"
+  },
+  "ambito_territorial": "Comunidad de Madrid",
+  "variables_criticas": [
+    "categoria_profesional",
+    "tipo_establecimiento",
+    "tipo_contrato",
+    "turno_trabajo",
+    "antiguedad_empresa",
+    "jornada_laboral"
+  ],
+  "variables_especificas": {},
+  "mapeo_establecimientos": {
+    "Bares": "C",
+    "Bodegas": "C",
+    "Catering": "D",
+    "Tabernas": "C",
+    "Heladerías": "C",
+    "Cafés-Bares": "C",
+    "Chocolaterías": "C",
+    "Croisanterías": "C",
+    "Salones de Té": "C",
+    "Salas de Fiesta": "A",
+    "Bares Especiales": "B",
+    "Salones de banquetes": "A",
+    "Cafeterías de una taza": "C",
+    "Cafeterías de dos tazas": "B",
+    "Restaurante-Espectáculo": "A",
+    "Cafeterías de tres tazas": "A",
+    "Discotecas y Salas de Baile": "A",
+    "Autoservicio de Restauración": "B",
+    "Restaurantes de tres tenedores": "B",
+    "Restaurantes de dos y un tenedor": "C",
+    "Bar-Restaurante de tres tenedores": "B",
+    "Bar-Restaurante de dos y un tenedor": "C",
+    "Restaurantes de cinco y cuatro tenedores": "A",
+    "Bar-Restaurante de cinco y cuatro tenedores": "A",
+    "Servicios de comida y bebida en Casinos de 1ª y 2ª categoría": "A",
+    "Servicios de comida y bebida en Casinos de 3ª y 4ª categoría": "B"
+  },
+  "categorias_profesionales": [
+    {
+      "grupo": "I",
+      "nivel": "I",
+      "nombre": "Jefe/a de Administración",
+      "salarios": {
+        "A": 1415.47,
+        "B": 1366.11,
+        "C": 1250.91
+      },
+      "sinonimos": ["Contable General", "Jefe/a de Contabilidad"],
+      "area_funcional": "Administración"
+    },
+    {
+      "grupo": "I",
+      "nivel": "I",
+      "nombre": "Jefe/a Comercial",
+      "salarios": {
+        "A": 1415.47,
+        "B": 1366.11,
+        "C": 1250.91
+      },
+      "sinonimos": [],
+      "area_funcional": "Comercial"
+    },
+    {
+      "grupo": "I",
+      "nivel": "I",
+      "nombre": "Jefe/a de Primera de Casinos",
+      "salarios": {
+        "A": 1415.47,
+        "B": 1366.11,
+        "C": 1250.91
+      },
+      "sinonimos": [],
+      "area_funcional": "Casinos"
+    },
+    {
+      "grupo": "I",
+      "nivel": "I",
+      "nombre": "Jefe/a de Cocina",
+      "salarios": {
+        "A": 1415.47,
+        "B": 1366.11,
+        "C": 1250.91
+      },
+      "sinonimos": [],
+      "area_funcional": "Cocina"
+    },
+    {
+      "grupo": "I",
+      "nivel": "I",
+      "nombre": "Jefe/a de Catering",
+      "salarios": {
+        "D": 1459.95
+      },
+      "sinonimos": [],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "I",
+      "nivel": "I",
+      "nombre": "Jefe/a de Restaurante o Sala",
+      "salarios": {
+        "A": 1415.47,
+        "B": 1366.11,
+        "C": 1250.91
+      },
+      "sinonimos": [
+        "Jefe/a de Sala",
+        "Jefe/a de Comedor",
+        "Primer/a Maitre",
+        "Maestresala"
+      ],
+      "area_funcional": "Sala"
+    },
+    {
+      "grupo": "I",
+      "nivel": "I",
+      "nombre": "Jefe/a de Operaciones Catering",
+      "salarios": {
+        "D": 1459.95
+      },
+      "sinonimos": ["Jefe/a de Operaciones"],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "I",
+      "nivel": "I",
+      "nombre": "Jefe/a de Servicios de Catering",
+      "salarios": {
+        "D": 1459.95
+      },
+      "sinonimos": [],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "I",
+      "nivel": "I",
+      "nombre": "Jefe/a de Servicios Técnicos",
+      "salarios": {
+        "A": 1415.47,
+        "B": 1366.11,
+        "C": 1250.91
+      },
+      "sinonimos": [],
+      "area_funcional": "Servicios Técnicos"
+    },
+    {
+      "grupo": "II",
+      "nivel": "II-A",
+      "nombre": "Jefe/a de Segunda de Casinos",
+      "salarios": {
+        "A": 1316.72,
+        "B": 1292.05,
+        "C": 1217.99
+      },
+      "sinonimos": [],
+      "area_funcional": "Casinos"
+    },
+    {
+      "grupo": "II",
+      "nivel": "II-A",
+      "nombre": "Segundo/a Jefe/a de Cocina",
+      "salarios": {
+        "A": 1316.72,
+        "B": 1292.05,
+        "C": 1217.99
+      },
+      "sinonimos": [],
+      "area_funcional": "Cocina"
+    },
+    {
+      "grupo": "II",
+      "nivel": "II-A",
+      "nombre": "Segundo/a Jefe/a de Restaurante o Sala",
+      "salarios": {
+        "A": 1316.72,
+        "B": 1292.05,
+        "C": 1217.99
+      },
+      "sinonimos": [
+        "Segundo/a Jefe/a de Comedor",
+        "Primer/a Encargado/a de Mostrador",
+        "Segundo/a Jefe/a de Sala"
+      ],
+      "area_funcional": "Sala"
+    },
+    {
+      "grupo": "II",
+      "nivel": "II-B",
+      "nombre": "Jefe/a de Partida",
+      "salarios": {
+        "A": 1300.28,
+        "B": 1267.33,
+        "C": 1201.51
+      },
+      "sinonimos": [],
+      "area_funcional": "Cocina"
+    },
+    {
+      "grupo": "II",
+      "nivel": "II-B",
+      "nombre": "Repostero/a de Catering",
+      "salarios": {
+        "D": 1356.77
+      },
+      "sinonimos": ["Repostero", "Repostera"],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "II",
+      "nivel": "II-B",
+      "nombre": "Jefe/a de Sala de Catering",
+      "salarios": {
+        "D": 1409.21
+      },
+      "sinonimos": ["Jefe/a de Sala"],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "II",
+      "nivel": "II-B",
+      "nombre": "Supervisor/a de Catering",
+      "salarios": {
+        "D": 1255.16
+      },
+      "sinonimos": ["Supervisor", "Supervisora"],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "II",
+      "nivel": "II-B",
+      "nombre": "Jefe/a de Sector",
+      "salarios": {
+        "A": 1300.28,
+        "B": 1267.33,
+        "C": 1201.51
+      },
+      "sinonimos": [],
+      "area_funcional": "Sala"
+    },
+    {
+      "grupo": "II",
+      "nivel": "II-B",
+      "nombre": "Segundo/a Encargado/a de Mostrador",
+      "salarios": {
+        "A": 1300.28,
+        "B": 1267.33,
+        "C": 1201.51
+      },
+      "sinonimos": [],
+      "area_funcional": "Mostrador"
+    },
+    {
+      "grupo": "II",
+      "nivel": "II-B",
+      "nombre": "Sumiller",
+      "salarios": {
+        "A": 1300.28,
+        "B": 1267.33,
+        "C": 1201.51
+      },
+      "sinonimos": [],
+      "area_funcional": "Sala"
+    },
+    {
+      "grupo": "II",
+      "nivel": "II-B",
+      "nombre": "Barman/Barwoman",
+      "salarios": {
+        "A": 1300.28,
+        "B": 1267.33,
+        "C": 1201.51
+      },
+      "sinonimos": ["Barman", "Barwoman"],
+      "area_funcional": "Bar"
+    },
+    {
+      "grupo": "II",
+      "nivel": "II-C",
+      "nombre": "Oficial/a de Repostero/a de Catering",
+      "salarios": {
+        "D": 1307.48
+      },
+      "sinonimos": ["Oficial de Repostero", "Oficial de Repostera"],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "II",
+      "nivel": "II-C",
+      "nombre": "Cocinero/a de Catering",
+      "salarios": {
+        "D": 1307.48
+      },
+      "sinonimos": ["Cocinero", "Cocinera"],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "II",
+      "nivel": "II-C",
+      "nombre": "Jefe/a de Equipo de Catering",
+      "salarios": {
+        "D": 1307.48
+      },
+      "sinonimos": ["Jefe/a de Equipo"],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Recepcionista",
+      "salarios": {
+        "A": 1283.83,
+        "B": 1250.91,
+        "C": 1160.37
+      },
+      "sinonimos": [
+        "Tenedor/a de cuentas de clientes",
+        "Interventor/a",
+        "Contable",
+        "Oficial de 1ª",
+        "Facturista",
+        "Cajero/a"
+      ],
+      "area_funcional": "Recepción"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Administrativo/a",
+      "salarios": {
+        "A": 1283.83,
+        "B": 1250.91,
+        "C": 1160.37
+      },
+      "sinonimos": [],
+      "area_funcional": "Administración"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Relaciones Públicas",
+      "salarios": {
+        "A": 1283.83,
+        "B": 1250.91,
+        "C": 1160.37
+      },
+      "sinonimos": [],
+      "area_funcional": "Comercial"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Comercial",
+      "salarios": {
+        "A": 1283.83,
+        "B": 1250.91,
+        "C": 1160.37
+      },
+      "sinonimos": [],
+      "area_funcional": "Comercial"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Oficial/a de Primera de Casinos",
+      "salarios": {
+        "A": 1283.83,
+        "B": 1250.91,
+        "C": 1160.37
+      },
+      "sinonimos": ["Oficial de Primera de Casinos"],
+      "area_funcional": "Casinos"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Cocinero/a",
+      "salarios": {
+        "A": 1283.83,
+        "B": 1250.91,
+        "C": 1160.37
+      },
+      "sinonimos": ["Cocinero", "Cocinera"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Repostero/a",
+      "salarios": {
+        "A": 1283.83,
+        "B": 1250.91,
+        "C": 1160.37
+      },
+      "sinonimos": ["Repostero", "Repostera"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Encargado/a de Economato",
+      "salarios": {
+        "A": 1283.83,
+        "B": 1250.91,
+        "C": 1160.37
+      },
+      "sinonimos": [
+        "Encargado/a de Economato y Bodega",
+        "Bodeguero/a",
+        "Encargado/a de Almacén"
+      ],
+      "area_funcional": "Economato"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Camarero/a",
+      "salarios": {
+        "A": 1283.83,
+        "B": 1250.91,
+        "C": 1160.37
+      },
+      "sinonimos": [
+        "Camarero",
+        "Camarera",
+        "Dependiente de Cafetería",
+        "Dependiente de Primera de Salas de Fiestas y Discotecas",
+        "Dependiente de 1ª",
+        "Planchista",
+        "Cafetero/a",
+        "Cajero/a de Comedor",
+        "Segundo/a barman/barwoman"
+      ],
+      "area_funcional": "Sala"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III-A",
+      "nombre": "Conductor/a de Equipo de Catering",
+      "salarios": {
+        "D": 1252.3
+      },
+      "sinonimos": ["Conductor", "Conductora"],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Ayudante de Supervisor/a",
+      "salarios": {
+        "D": 1230.55
+      },
+      "sinonimos": [],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Encargado/a de Sección o Turno",
+      "salarios": {
+        "A": 1283.83,
+        "B": 1250.91,
+        "C": 1160.37
+      },
+      "sinonimos": [
+        "Encargado/a de sala",
+        "Encargado/a de Lencería",
+        "Encargado/a de fregadores"
+      ],
+      "area_funcional": "Varios"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Lencero/a",
+      "salarios": {
+        "A": 1283.83,
+        "B": 1250.91,
+        "C": 1160.37
+      },
+      "sinonimos": ["Lencero", "Lencera"],
+      "area_funcional": "Varios"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Planchador/a",
+      "salarios": {
+        "A": 1283.83,
+        "B": 1250.91,
+        "C": 1160.37
+      },
+      "sinonimos": ["Planchador", "Planchadora"],
+      "area_funcional": "Varios"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Lavandero/a",
+      "salarios": {
+        "A": 1283.83,
+        "B": 1250.91,
+        "C": 1160.37
+      },
+      "sinonimos": ["Lavandero", "Lavandera"],
+      "area_funcional": "Varios"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III",
+      "nombre": "Especialista de Mantenimiento y Servicios",
+      "salarios": {
+        "A": 1283.83,
+        "B": 1250.91,
+        "C": 1160.37
+      },
+      "sinonimos": [
+        "Mecánico/a",
+        "Calefactor/a",
+        "Ebanista",
+        "Carpintero/a",
+        "Electricista",
+        "Albañil",
+        "Pintor/a",
+        "Conductor/a",
+        "Fontanero/a",
+        "Jardinero/a"
+      ],
+      "area_funcional": "Mantenimiento"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III-B",
+      "nombre": "Ayudante de Equipo de Catering",
+      "salarios": {
+        "D": 1201.36
+      },
+      "sinonimos": ["Ayudante de Equipo"],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "III",
+      "nivel": "III-B",
+      "nombre": "Especialista de Mantenimiento y Servicios Técnicos de Catering",
+      "salarios": {
+        "D": 1225.38
+      },
+      "sinonimos": [],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "IV",
+      "nivel": "IV",
+      "nombre": "Ayudante de Recepción",
+      "salarios": {
+        "A": 1217.99,
+        "B": 1185.05,
+        "C": 1127.42
+      },
+      "sinonimos": [
+        "Intérprete",
+        "Conserje de Casino",
+        "Ayudante de Conserje",
+        "Ordenanza de Salón y Cobrador/a de Casinos"
+      ],
+      "area_funcional": "Recepción"
+    },
+    {
+      "grupo": "IV",
+      "nivel": "IV",
+      "nombre": "Ayudante Administrativo",
+      "salarios": {
+        "A": 1217.99,
+        "B": 1185.05,
+        "C": 1127.42
+      },
+      "sinonimos": [
+        "Oficial del Contabilidad",
+        "Oficial de 2ª",
+        "Auxiliar de Oficina y Contabilidad",
+        "Auxiliar de Caja"
+      ],
+      "area_funcional": "Administración"
+    },
+    {
+      "grupo": "IV",
+      "nivel": "IV",
+      "nombre": "Telefonista",
+      "salarios": {
+        "A": 1217.99,
+        "B": 1185.05,
+        "C": 1127.42
+      },
+      "sinonimos": ["Telefonista de 1ª y 2ª"],
+      "area_funcional": "Varios"
+    },
+    {
+      "grupo": "IV",
+      "nivel": "IV",
+      "nombre": "Oficial/a de Segunda de Casinos",
+      "salarios": {
+        "A": 1217.99,
+        "B": 1185.05,
+        "C": 1127.42
+      },
+      "sinonimos": ["Oficial de Segunda de Casinos"],
+      "area_funcional": "Casinos"
+    },
+    {
+      "grupo": "IV",
+      "nivel": "IV",
+      "nombre": "Ayudante de Economato",
+      "salarios": {
+        "A": 1217.99,
+        "B": 1185.05,
+        "C": 1127.42
+      },
+      "sinonimos": ["Ayudante de Economato y Bodega"],
+      "area_funcional": "Economato"
+    },
+    {
+      "grupo": "IV",
+      "nivel": "IV",
+      "nombre": "Ayudante de Cocina",
+      "salarios": {
+        "A": 1217.99,
+        "B": 1185.05,
+        "C": 1127.42
+      },
+      "sinonimos": ["Ayudante de Repostero/a", "Oficial/a de Repostero/a"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "grupo": "IV",
+      "nivel": "IV",
+      "nombre": "Preparador/a o Montador/a de Catering",
+      "salarios": {
+        "D": 1175.65
+      },
+      "sinonimos": ["Preparador", "Preparadora"],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "IV",
+      "nivel": "IV",
+      "nombre": "Ayudante de Camarero/a",
+      "salarios": {
+        "A": 1217.99,
+        "B": 1185.05,
+        "C": 1127.42
+      },
+      "sinonimos": [
+        "Ayudante de Camarero",
+        "Ayudante de Camarera",
+        "Ayudante (Cafeterías)",
+        "Dependiente de Segunda de Salas de Fiestas y Discotecas",
+        "Dependiente de Segunda (Bares)",
+        "Ayudante de Planchista",
+        "Ayudante de Barman/Barwoman",
+        "Ayudante de Cafetero/a"
+      ],
+      "area_funcional": "Sala"
+    },
+    {
+      "grupo": "IV",
+      "nivel": "IV",
+      "nombre": "Repartidor",
+      "salarios": {
+        "A": 1217.99,
+        "B": 1185.05,
+        "C": 1127.42
+      },
+      "sinonimos": [],
+      "area_funcional": "Varios"
+    },
+    {
+      "grupo": "V",
+      "nivel": "V",
+      "nombre": "Portero/a",
+      "salarios": {
+        "A": 1152.15,
+        "B": 1119.22,
+        "C": 1086.31
+      },
+      "sinonimos": [
+        "Portero",
+        "Portera",
+        "Aparcacoches",
+        "Portero/a de Coches",
+        "Recibidor/a de accesos y de servicios"
+      ],
+      "area_funcional": "Varios"
+    },
+    {
+      "grupo": "V",
+      "nivel": "V",
+      "nombre": "Vigilante",
+      "salarios": {
+        "A": 1152.15,
+        "B": 1119.22,
+        "C": 1086.31
+      },
+      "sinonimos": [],
+      "area_funcional": "Varios"
+    },
+    {
+      "grupo": "V",
+      "nivel": "V",
+      "nombre": "Botones",
+      "salarios": {
+        "A": 1152.15,
+        "B": 1119.22,
+        "C": 1086.31
+      },
+      "sinonimos": [],
+      "area_funcional": "Varios"
+    },
+    {
+      "grupo": "V",
+      "nivel": "V",
+      "nombre": "Cobrador/a",
+      "salarios": {
+        "A": 1152.15,
+        "B": 1119.22,
+        "C": 1086.31
+      },
+      "sinonimos": ["Cobrador", "Cobradora"],
+      "area_funcional": "Varios"
+    },
+    {
+      "grupo": "V",
+      "nivel": "V",
+      "nombre": "Taquillero/a",
+      "salarios": {
+        "A": 1152.15,
+        "B": 1119.22,
+        "C": 1086.31
+      },
+      "sinonimos": ["Taquillero", "Taquillera"],
+      "area_funcional": "Varios"
+    },
+    {
+      "grupo": "V",
+      "nivel": "V",
+      "nombre": "Guardarropa",
+      "salarios": {
+        "A": 1152.15,
+        "B": 1119.22,
+        "C": 1086.31
+      },
+      "sinonimos": [],
+      "area_funcional": "Varios"
+    },
+    {
+      "grupo": "V",
+      "nivel": "V",
+      "nombre": "Auxiliar de Oficina",
+      "salarios": {
+        "A": 1152.15,
+        "B": 1119.22,
+        "C": 1086.31
+      },
+      "sinonimos": [],
+      "area_funcional": "Administración"
+    },
+    {
+      "grupo": "V",
+      "nivel": "V",
+      "nombre": "Auxiliar de Recepción",
+      "salarios": {
+        "A": 1152.15,
+        "B": 1119.22,
+        "C": 1086.31
+      },
+      "sinonimos": [],
+      "area_funcional": "Recepción"
+    },
+    {
+      "grupo": "V",
+      "nivel": "V",
+      "nombre": "Auxiliar de Casinos",
+      "salarios": {
+        "A": 1152.15,
+        "B": 1119.22,
+        "C": 1086.31
+      },
+      "sinonimos": [],
+      "area_funcional": "Casinos"
+    },
+    {
+      "grupo": "V",
+      "nivel": "V",
+      "nombre": "Aspirante de Casinos",
+      "salarios": {
+        "A": 1152.15,
+        "B": 1119.22,
+        "C": 1086.31
+      },
+      "sinonimos": [],
+      "area_funcional": "Casinos"
+    },
+    {
+      "grupo": "V",
+      "nivel": "V",
+      "nombre": "Auxiliar de Cocina y Economato",
+      "salarios": {
+        "A": 1152.15,
+        "B": 1119.22,
+        "C": 1086.31
+      },
+      "sinonimos": [
+        "Marmitón",
+        "Pinche",
+        "Fregador/a",
+        "Mozo de Almacén",
+        "Personal de Platería"
+      ],
+      "area_funcional": "Cocina"
+    },
+    {
+      "grupo": "V",
+      "nivel": "V",
+      "nombre": "Auxiliar de Preparación / Montaje de Catering",
+      "salarios": {
+        "D": 1175.65
+      },
+      "sinonimos": [],
+      "area_funcional": "Catering"
+    },
+    {
+      "grupo": "V",
+      "nivel": "V",
+      "nombre": "Auxiliar de Limpieza",
+      "salarios": {
+        "A": 1152.15,
+        "B": 1119.22,
+        "C": 1086.31
+      },
+      "sinonimos": [
+        "Personal de Limpieza",
+        "Fregador",
+        "Fregadora",
+        "Limpiador",
+        "Limpiadora",
+        "Mozo de Lavandería",
+        "Moza de Lavandería"
+      ],
+      "area_funcional": "Limpieza"
+    },
+    {
+      "grupo": "V",
+      "nivel": "V",
+      "nombre": "Auxiliar de Mantenimiento y Servicios",
+      "salarios": {
+        "A": 1152.15,
+        "B": 1119.22,
+        "C": 1086.31
+      },
+      "sinonimos": [
+        "Ayudante de Mecánico/a o Calefactor/a",
+        "Ayudante de Ebanista",
+        "de Carpintero/a",
+        "de Electricista",
+        "de Albañil y de Pintor/a",
+        "Lavacoches",
+        "Mozo de Billar o Salón de Recreo",
+        "Guarda Exterior"
+      ],
+      "area_funcional": "Mantenimiento"
+    }
+  ]
+}

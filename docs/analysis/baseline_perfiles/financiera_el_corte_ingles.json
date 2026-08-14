@@ -1,0 +1,247 @@
+{
+  "ambito": "empresa",
+  "jornada": {
+    "articulo": "Artículo 24",
+    "horas_anuales": 1762,
+    "distribucion_irregular": true
+  },
+  "convenio": "Convenio colectivo de la empresa Financiera El Corte Inglés, EFC, SA",
+  "vigencia": {
+    "fin": "2027",
+    "inicio": "2025",
+    "prorroga_automatica": false
+  },
+  "vacaciones": {
+    "articulo": "Artículo 32.1",
+    "dias_naturales": 31
+  },
+  "horas_extra": {
+    "articulo": "Artículo 31",
+    "compensacion_descanso": true,
+    "recargo_laborable_pct": 30
+  },
+  "complementos": [
+    {
+      "tipo": "otro",
+      "valor": 255.79,
+      "nombre": "Antigüedad",
+      "articulo": "Artículo 17",
+      "condicion": "Por cada cuatro años de servicio",
+      "base_calculo": "Primer cuatrienio: 255,79 euros/año; Segundo: 225,98 euros/año; Tercero: 201,94 euros/año; Cuarto y sucesivos: 192,32 euros/año"
+    },
+    {
+      "tipo": "porcentaje",
+      "valor": 25,
+      "nombre": "Plus de nocturnidad",
+      "articulo": "Artículo 18",
+      "condicion": "Trabajo en período nocturno",
+      "base_calculo": "25% del valor/hora sobre horas efectivamente trabajadas en período nocturno"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 30,
+      "nombre": "Complemento de idiomas",
+      "articulo": "Artículo 20",
+      "condicion": "Uso habitual de idioma distinto de los oficiales en España durante más del 35% de la jornada mensual",
+      "base_calculo": "30 euros mensuales para jornadas a tiempo completo"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 180,
+      "nombre": "Ayuda de guardería",
+      "articulo": "Artículo 39",
+      "condicion": "Hijos menores de hasta tres años",
+      "base_calculo": "180 euros brutos anuales por año escolar completo"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 33.3,
+      "nombre": "Compensación de gastos teletrabajo",
+      "articulo": "Artículo 47.5",
+      "condicion": "Prestación efectiva de teletrabajo",
+      "base_calculo": "33,3 euros mensuales por jornada completa en teletrabajo, proporcional a días efectivos"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 400,
+      "nombre": "Bolsa de vacaciones",
+      "articulo": "Artículo 32.4",
+      "condicion": "No poder disfrutar vacaciones entre junio y septiembre por necesidad del servicio",
+      "base_calculo": "400 euros por período de 21 días no disfrutados entre junio y septiembre"
+    },
+    {
+      "tipo": "porcentaje",
+      "valor": 100,
+      "nombre": "Complemento IT",
+      "articulo": "Artículo 44",
+      "condicion": "Incapacidad Temporal desde el cuarto día del primer proceso anual",
+      "base_calculo": "Complemento hasta alcanzar el 100% del Salario Base de Grupo"
+    },
+    {
+      "tipo": "porcentaje",
+      "valor": 100,
+      "nombre": "Complemento riesgo embarazo",
+      "articulo": "Artículo 36.I",
+      "condicion": "Suspensión por riesgo durante el embarazo",
+      "base_calculo": "Complemento hasta alcanzar el 100% del salario base de grupo"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 24,
+      "nombre": "Compensación domingo/festivo trabajado",
+      "articulo": "Artículo 29",
+      "condicion": "A partir del 18º domingo y festivo trabajado al año, de forma voluntaria",
+      "base_calculo": "24 euros por domingo o festivo trabajado"
+    },
+    {
+      "tipo": "otro",
+      "valor": 0,
+      "nombre": "Gratificación jubilación anticipada",
+      "articulo": "Artículo 43",
+      "condicion": "Jubilación anticipada voluntaria, si organizativamente es posible",
+      "base_calculo": "Mitad de las mensualidades adelantadas respecto a edad ordinaria, máximo 12 mensualidades"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 0,
+      "nombre": "Incremento variable anual BDI",
+      "articulo": "Artículo 23.2",
+      "condicion": "Beneficios después de impuestos superiores al año anterior",
+      "base_calculo": "Entre 170 y 300 euros según grupo profesional y crecimiento BDI"
+    }
+  ],
+  "nombre_corto": "Financiera El Corte Inglés",
+  "periodo_prueba": [
+    {
+      "articulo": "Artículo 4.1",
+      "duracion": "Máximo 6 meses",
+      "tipo_trabajador": "General"
+    },
+    {
+      "articulo": "Artículo 4.1",
+      "duracion": "No superior a la duración del contrato",
+      "tipo_trabajador": "Contratos de duración determinada"
+    },
+    {
+      "articulo": "Artículo 4.1",
+      "duracion": "Máximo 3 meses de trabajo efectivo",
+      "tipo_trabajador": "Contratos fijos-discontinuos"
+    },
+    {
+      "articulo": "Artículo 7.2",
+      "duracion": "No se puede pactar",
+      "tipo_trabajador": "Contrato formación en alternancia"
+    }
+  ],
+  "codigo_convenio": "90103922012021",
+  "notas_extraccion": [
+    "El convenio establece salarios base anuales diferenciados por grupo profesional y antigüedad en la empresa (3, 6, 12 años o más) para el grupo de Profesionales.",
+    "Las pagas extraordinarias son 4 al año: Beneficios (abril), Julio, Fomento (octubre) y Navidad (diciembre).",
+    "El salario base anual se refiere a 16 pagas (12 mensuales + 4 extraordinarias).",
+    "Se incluye tabla de salario/hora para cada grupo profesional calculado sobre 1.762 horas anuales.",
+    "El convenio prevé incrementos salariales del 2% anual en 2026 y 2027, más un incremento variable no consolidable en función de beneficios.",
+    "No se especifican tipos de establecimiento ni clasificación por categorías de centro de trabajo, ya que se trata de un convenio de empresa del sector financiero.",
+    "El complemento de antigüedad se mantiene en importes fijos que no se incrementan con las subidas salariales.",
+    "Existe un sistema de acumulación de horas complementarias para contratos a tiempo parcial con derecho a consolidación del 25% del promedio de horas realizadas.",
+    "El convenio incluye medidas específicas de conciliación, igualdad y protección LGTBI.",
+    "Se establece un régimen detallado de teletrabajo con compensación de gastos de 33,3 euros mensuales.",
+    "Los grupos Técnico y Mando se subdividen en I y II según metodología de valoración de puestos externa."
+  ],
+  "valores_posibles": {
+    "tipo_contrato": [
+      "indefinido",
+      "temporal",
+      "fijo discontinuo",
+      "formacion en alternancia",
+      "practicas profesionales",
+      "tiempo parcial",
+      "relevo"
+    ],
+    "jornada_laboral": ["completa", "parcial"],
+    "grupo_profesional": [
+      "Personal Base",
+      "Profesional",
+      "Profesional Coordinador",
+      "Técnico I",
+      "Técnico II",
+      "Mando I",
+      "Mando II"
+    ],
+    "antiguedad_empresa": ["0-2 años", "3-5 años", "6-11 años", "12 años o más"]
+  },
+  "tablas_salariales": {
+    "num_pagas": 16,
+    "pagas_extra": 4,
+    "ano_referencia": "2025",
+    "revision_salarial": "Incremento del 2% en 2026 y 2% en 2027. Incremento variable anual en función de beneficios después de impuestos (BDI) para 2026 y 2027"
+  },
+  "ambito_territorial": "Estatal",
+  "variables_criticas": [
+    "grupo_profesional",
+    "antiguedad_empresa",
+    "tipo_contrato",
+    "jornada_laboral"
+  ],
+  "variables_especificas": {},
+  "mapeo_establecimientos": {},
+  "categorias_profesionales": [
+    {
+      "grupo": "Personal Base",
+      "nivel": "I",
+      "nombre": "Personal Base",
+      "sinonimos": ["Personal de Base", "Grupo de Personal Base"],
+      "salario_base_mensual": 17000
+    },
+    {
+      "grupo": "Profesional",
+      "nivel": "II",
+      "nombre": "Profesional",
+      "salarios": {
+        "3 años o más": 18000,
+        "6 años o más": 19700,
+        "12 años o más": 22000
+      },
+      "sinonimos": ["Profesionales", "Grupo de Profesionales"]
+    },
+    {
+      "grupo": "Coordinador",
+      "nivel": "III",
+      "nombre": "Profesional Coordinador",
+      "sinonimos": [
+        "Profesionales Coordinadores",
+        "Coordinador",
+        "Coordinadora",
+        "Grupo de Profesionales Coordinadores"
+      ],
+      "salario_base_mensual": 23300
+    },
+    {
+      "grupo": "Técnico",
+      "nivel": "IV-A",
+      "nombre": "Técnico I",
+      "sinonimos": ["Técnica I", "Grupo de Técnicos I"],
+      "salario_base_mensual": 24000
+    },
+    {
+      "grupo": "Técnico",
+      "nivel": "IV-B",
+      "nombre": "Técnico II",
+      "sinonimos": ["Técnica II", "Grupo de Técnicos II"],
+      "salario_base_mensual": 26000
+    },
+    {
+      "grupo": "Mando",
+      "nivel": "V-A",
+      "nombre": "Mando I",
+      "sinonimos": ["Grupo de Mandos I"],
+      "salario_base_mensual": 24000
+    },
+    {
+      "grupo": "Mando",
+      "nivel": "V-B",
+      "nombre": "Mando II",
+      "sinonimos": ["Grupo de Mandos II"],
+      "salario_base_mensual": 26000
+    }
+  ]
+}

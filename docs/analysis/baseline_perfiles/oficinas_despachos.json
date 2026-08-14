@@ -1,0 +1,415 @@
+{
+  "ambito": "autonomico",
+  "jornada": {
+    "articulo": "Art. 28",
+    "horas_anuales": 1765,
+    "distribucion_irregular": true
+  },
+  "convenio": "Convenio Colectivo del Sector de Oficinas y Despachos en la Comunidad Autónoma de Madrid",
+  "vigencia": {
+    "fin": "2026",
+    "inicio": "2025",
+    "prorroga_automatica": false
+  },
+  "vacaciones": {
+    "articulo": "Art. 31",
+    "dias_laborables": 23
+  },
+  "horas_extra": {
+    "articulo": "No se especifica régimen de horas extraordinarias en el convenio"
+  },
+  "complementos": [
+    {
+      "tipo": "otro",
+      "valor": 4,
+      "nombre": "Complemento personal de antigüedad",
+      "articulo": "Art. 22",
+      "condicion": "por cada cuatro años de servicios",
+      "base_calculo": "sueldo base"
+    },
+    {
+      "tipo": "porcentaje",
+      "valor": 20,
+      "nombre": "Plus de nocturnidad",
+      "articulo": "Art. 24",
+      "condicion": "horas trabajadas entre las 22:00 y las 6:00",
+      "excepcion": "personal contratado para horario nocturno fijo (guardas, vigilantes, serenos, porteros de noche)",
+      "base_calculo": "sueldo base"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 84.27,
+      "nombre": "Dieta íntegra",
+      "articulo": "Art. 26",
+      "condicion": "traslado fuera de la localidad del centro de trabajo"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 0.36,
+      "nombre": "Kilometraje",
+      "articulo": "Art. 26",
+      "condicion": "por cada kilómetro recorrido"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 1.64,
+      "nombre": "Compensación gastos teletrabajo",
+      "articulo": "Art. 45",
+      "condicion": "por cada día de trabajo a distancia efectivo"
+    }
+  ],
+  "nombre_corto": "Oficinas y Despachos",
+  "periodo_prueba": [
+    {
+      "articulo": "Art. 9",
+      "duracion": "6 meses",
+      "tipo_trabajador": "Personal titulado"
+    },
+    {
+      "articulo": "Art. 9",
+      "duracion": "2 meses",
+      "tipo_trabajador": "Restante personal, excepto el no cualificado"
+    },
+    {
+      "articulo": "Art. 9",
+      "duracion": "1 mes",
+      "tipo_trabajador": "Personal no cualificado"
+    }
+  ],
+  "codigo_convenio": "28003005011981",
+  "notas_extraccion": [
+    "El convenio no especifica tipos de establecimiento ni mapeo de los mismos, ya que se trata del sector de oficinas y despachos (no hostelería).",
+    "No se incluye información sobre horas extraordinarias más allá de la referencia al artículo 35 del Estatuto de los Trabajadores.",
+    "El convenio incluye regulación extensa sobre trabajo a distancia/teletrabajo (Art. 45) con compensación de gastos específica.",
+    "Las tablas salariales para 2026 están incluidas en el Anexo II con incremento del 2,7%.",
+    "El complemento de antigüedad se calcula como cuatrienios (cada 4 años) al 4% del sueldo base.",
+    "Existe una cláusula de actualización salarial vinculada al SMI para 2026 (Art. 18.6).",
+    "El convenio regula promoción profesional automática para personal de grupos V y IV que realicen tareas administrativas (Art. 16.2)."
+  ],
+  "valores_posibles": {
+    "tipo_contrato": [
+      "indefinido",
+      "temporal",
+      "fijo discontinuo",
+      "formacion",
+      "practicas"
+    ],
+    "turno_trabajo": ["manana", "tarde", "noche", "rotativo", "partido"],
+    "jornada_laboral": ["completa", "parcial"],
+    "grupo_profesional": ["I", "II", "III", "IV", "V"],
+    "nivel_profesional": ["1", "2", "3", "4", "5", "6", "7", "8", "9"],
+    "antiguedad_empresa": [
+      "0-4 anos",
+      "4-8 anos",
+      "8-12 anos",
+      "12-16 anos",
+      "16-20 anos",
+      "mas de 20 anos"
+    ],
+    "categoria_profesional": [
+      "Titulado/a Superior",
+      "Titulado/a Medio",
+      "Jefe/a Superior",
+      "Jefe/a 1ª",
+      "Jefe/a Informática",
+      "Analista",
+      "Programador/a",
+      "Jefe/a 2ª",
+      "Jefe/a Delineación",
+      "Jefe/a Explotación",
+      "Ofic. 1ª Admtvo.",
+      "Delineante Proyect.",
+      "Operador/a 1ª",
+      "Ofic. 2ª Admtvo.",
+      "Delineante",
+      "Operador 2ª",
+      "Encargado/a OV",
+      "Dibujante",
+      "Ofic. 1ª OV",
+      "Conductor/a",
+      "Administrativo/a",
+      "Grabador/a Datos",
+      "Calcador",
+      "Ofic. 2ª OV",
+      "Auxiliar Administrativo",
+      "Vigilante",
+      "Conserje",
+      "Ordenanza",
+      "Limpiador/a",
+      "Mozo",
+      "Peón"
+    ]
+  },
+  "tablas_salariales": {
+    "num_pagas": 14,
+    "pagas_extra": 2,
+    "ano_referencia": "2025",
+    "revision_salarial": "2026: incremento del 2,7%"
+  },
+  "ambito_territorial": "Comunidad de Madrid",
+  "variables_criticas": [
+    "categoria_profesional",
+    "grupo_profesional",
+    "nivel_profesional",
+    "tipo_contrato",
+    "jornada_laboral",
+    "antiguedad_empresa",
+    "turno_trabajo"
+  ],
+  "variables_especificas": {},
+  "mapeo_establecimientos": {},
+  "categorias_profesionales": [
+    {
+      "grupo": "I",
+      "nivel": "1",
+      "nombre": "Titulado/a Superior",
+      "sinonimos": ["Titulado Superior", "Titulada Superior"],
+      "salario_base_mensual": 1518.06
+    },
+    {
+      "grupo": "I",
+      "nivel": "2",
+      "nombre": "Titulado/a Medio",
+      "sinonimos": ["Titulado Medio", "Titulada Medio"],
+      "salario_base_mensual": 1467.91
+    },
+    {
+      "grupo": "I",
+      "nivel": "2",
+      "nombre": "Jefe/a Superior",
+      "sinonimos": ["Jefe Superior", "Jefa Superior"],
+      "salario_base_mensual": 1467.91
+    },
+    {
+      "grupo": "II",
+      "nivel": "3",
+      "nombre": "Jefe/a 1ª",
+      "sinonimos": ["Jefe 1ª", "Jefa 1ª", "Jefe de Primera", "Jefa de Primera"],
+      "salario_base_mensual": 1413.19
+    },
+    {
+      "grupo": "II",
+      "nivel": "3",
+      "nombre": "Jefe/a Informática",
+      "sinonimos": [
+        "Jefe Informática",
+        "Jefa Informática",
+        "Jefe de Informática",
+        "Jefa de Informática"
+      ],
+      "salario_base_mensual": 1413.19
+    },
+    {
+      "grupo": "II",
+      "nivel": "3",
+      "nombre": "Analista",
+      "sinonimos": ["Analistas"],
+      "salario_base_mensual": 1413.19
+    },
+    {
+      "grupo": "II",
+      "nivel": "3",
+      "nombre": "Programador/a",
+      "sinonimos": ["Programador", "Programadora"],
+      "salario_base_mensual": 1413.19
+    },
+    {
+      "grupo": "II",
+      "nivel": "4",
+      "nombre": "Jefe/a 2ª",
+      "sinonimos": ["Jefe 2ª", "Jefa 2ª", "Jefe de Segunda", "Jefa de Segunda"],
+      "salario_base_mensual": 1358.45
+    },
+    {
+      "grupo": "II",
+      "nivel": "4",
+      "nombre": "Jefe/a Delineación",
+      "sinonimos": [
+        "Jefe Delineación",
+        "Jefa Delineación",
+        "Jefe de Delineación",
+        "Jefa de Delineación"
+      ],
+      "salario_base_mensual": 1358.45
+    },
+    {
+      "grupo": "II",
+      "nivel": "4",
+      "nombre": "Jefe/a Explotación",
+      "sinonimos": [
+        "Jefe Explotación",
+        "Jefa Explotación",
+        "Jefe de Explotación",
+        "Jefa de Explotación"
+      ],
+      "salario_base_mensual": 1358.45
+    },
+    {
+      "grupo": "III",
+      "nivel": "5",
+      "nombre": "Ofic. 1ª Admtvo.",
+      "sinonimos": [
+        "Oficial 1ª Administrativo",
+        "Oficial Primera Administrativo",
+        "Oficial 1ª Administrativa",
+        "Oficial Primera Administrativa"
+      ],
+      "salario_base_mensual": 1258.19
+    },
+    {
+      "grupo": "III",
+      "nivel": "5",
+      "nombre": "Delineante Proyect.",
+      "sinonimos": ["Delineante Proyectista", "Delineante de Proyectos"],
+      "salario_base_mensual": 1258.19
+    },
+    {
+      "grupo": "III",
+      "nivel": "5",
+      "nombre": "Operador/a 1ª",
+      "sinonimos": [
+        "Operador 1ª",
+        "Operadora 1ª",
+        "Operador Primera",
+        "Operadora Primera"
+      ],
+      "salario_base_mensual": 1258.19
+    },
+    {
+      "grupo": "III",
+      "nivel": "6",
+      "nombre": "Ofic. 2ª Admtvo.",
+      "sinonimos": [
+        "Oficial 2ª Administrativo",
+        "Oficial Segunda Administrativo",
+        "Oficial 2ª Administrativa",
+        "Oficial Segunda Administrativa"
+      ],
+      "salario_base_mensual": 1230.87
+    },
+    {
+      "grupo": "III",
+      "nivel": "6",
+      "nombre": "Delineante",
+      "sinonimos": ["Delineantes"],
+      "salario_base_mensual": 1230.87
+    },
+    {
+      "grupo": "III",
+      "nivel": "6",
+      "nombre": "Operador 2ª",
+      "sinonimos": ["Operador Segunda", "Operadora 2ª", "Operadora Segunda"],
+      "salario_base_mensual": 1230.87
+    },
+    {
+      "grupo": "III",
+      "nivel": "6",
+      "nombre": "Encargado/a OV",
+      "sinonimos": ["Encargado OV", "Encargada OV"],
+      "salario_base_mensual": 1230.87
+    },
+    {
+      "grupo": "IV",
+      "nivel": "7",
+      "nombre": "Dibujante",
+      "sinonimos": ["Dibujantes"],
+      "salario_base_mensual": 1208.68
+    },
+    {
+      "grupo": "IV",
+      "nivel": "7",
+      "nombre": "Ofic. 1ª OV",
+      "sinonimos": ["Oficial 1ª OV", "Oficial Primera OV"],
+      "salario_base_mensual": 1208.68
+    },
+    {
+      "grupo": "IV",
+      "nivel": "7",
+      "nombre": "Conductor/a",
+      "sinonimos": ["Conductor", "Conductora"],
+      "salario_base_mensual": 1208.68
+    },
+    {
+      "grupo": "IV",
+      "nivel": "8",
+      "nombre": "Administrativo/a",
+      "sinonimos": ["Administrativo", "Administrativa"],
+      "salario_base_mensual": 1196.35
+    },
+    {
+      "grupo": "IV",
+      "nivel": "8",
+      "nombre": "Grabador/a Datos",
+      "sinonimos": [
+        "Grabador Datos",
+        "Grabadora Datos",
+        "Grabador de Datos",
+        "Grabadora de Datos"
+      ],
+      "salario_base_mensual": 1196.35
+    },
+    {
+      "grupo": "IV",
+      "nivel": "8",
+      "nombre": "Calcador",
+      "sinonimos": ["Calcadora", "Calcadores"],
+      "salario_base_mensual": 1196.35
+    },
+    {
+      "grupo": "IV",
+      "nivel": "8",
+      "nombre": "Ofic. 2ª OV",
+      "sinonimos": ["Oficial 2ª OV", "Oficial Segunda OV"],
+      "salario_base_mensual": 1196.35
+    },
+    {
+      "grupo": "V",
+      "nivel": "9",
+      "nombre": "Auxiliar Administrativo",
+      "sinonimos": ["Auxiliar Administrativa", "Auxiliares Administrativos"],
+      "salario_base_mensual": 1184
+    },
+    {
+      "grupo": "V",
+      "nivel": "9",
+      "nombre": "Vigilante",
+      "sinonimos": ["Vigilanta", "Vigilantes"],
+      "salario_base_mensual": 1184
+    },
+    {
+      "grupo": "V",
+      "nivel": "9",
+      "nombre": "Conserje",
+      "sinonimos": ["Conserjes"],
+      "salario_base_mensual": 1184
+    },
+    {
+      "grupo": "V",
+      "nivel": "9",
+      "nombre": "Ordenanza",
+      "sinonimos": ["Ordenanzas"],
+      "salario_base_mensual": 1184
+    },
+    {
+      "grupo": "V",
+      "nivel": "9",
+      "nombre": "Limpiador/a",
+      "sinonimos": ["Limpiador", "Limpiadora", "Limpiadores"],
+      "salario_base_mensual": 1184
+    },
+    {
+      "grupo": "V",
+      "nivel": "9",
+      "nombre": "Mozo",
+      "sinonimos": ["Moza", "Mozos"],
+      "salario_base_mensual": 1184
+    },
+    {
+      "grupo": "V",
+      "nivel": "9",
+      "nombre": "Peón",
+      "sinonimos": ["Peona", "Peones"],
+      "salario_base_mensual": 1184
+    }
+  ]
+}

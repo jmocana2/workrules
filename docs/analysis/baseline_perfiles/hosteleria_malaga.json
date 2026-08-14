@@ -1,0 +1,1224 @@
+{
+  "ambito": "provincial",
+  "jornada": {
+    "horas_anuales": 1800,
+    "horas_semanales": 40,
+    "distribucion_irregular": false
+  },
+  "convenio": "Convenio Colectivo del Sector de Hostelería de Málaga y Provincia",
+  "vigencia": {
+    "fin": "2026",
+    "inicio": "2025",
+    "prorroga_automatica": true
+  },
+  "vacaciones": {},
+  "horas_extra": {},
+  "complementos": [
+    {
+      "tipo": "cantidad_fija",
+      "valor": 1589.06,
+      "nombre": "Bolsa de Vacaciones Anual",
+      "articulo": "Artículo 36",
+      "condicion": "Todas las categorías y establecimientos Secciones 1ª y 2ª",
+      "base_calculo": "Anual"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 2117.91,
+      "nombre": "Bolsa de Vacaciones Anual",
+      "articulo": "Artículo 36",
+      "condicion": "Todas las categorías y establecimientos Sección 7ª",
+      "base_calculo": "Anual"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 943.36,
+      "nombre": "Bolsa de Vacaciones Anual",
+      "articulo": "Artículo 36",
+      "condicion": "Todas las categorías y establecimientos resto de secciones",
+      "base_calculo": "Anual"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 59.44,
+      "nombre": "Vestuario",
+      "articulo": "Artículo 17",
+      "condicion": "Hoteles y Apartamentos de 5, 4 y 3 estrellas o llaves",
+      "base_calculo": "Mensual"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 29.71,
+      "nombre": "Vestuario",
+      "articulo": "Artículo 17",
+      "condicion": "Resto de establecimientos",
+      "base_calculo": "Mensual"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 29.71,
+      "nombre": "Plus Ayuda Familiar",
+      "articulo": "Artículo 62",
+      "condicion": "Todas las categorías y secciones",
+      "base_calculo": "Mensual"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 59.44,
+      "nombre": "Manutención",
+      "articulo": "Artículo 37",
+      "condicion": "Compensación en metálico en establecimientos de comida",
+      "base_calculo": "Mensual"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 123.76,
+      "nombre": "Plus Convenio - Ayuda a la Cultura",
+      "articulo": "Artículo 76",
+      "condicion": "Complemento por extinguido plus ayuda a la cultura - Sección 6ª",
+      "base_calculo": "Mensual"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 149.16,
+      "nombre": "Plus Abolición Porcentaje - Participación Máxima",
+      "articulo": "Artículo 76",
+      "condicion": "Sección 6ª",
+      "base_calculo": "Mensual"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 50.43,
+      "nombre": "Plus Abolición Porcentaje - Participación Mínima",
+      "articulo": "Artículo 76",
+      "condicion": "Sección 6ª",
+      "base_calculo": "Mensual"
+    }
+  ],
+  "nombre_corto": "Hostelería Málaga",
+  "periodo_prueba": [],
+  "codigo_convenio": "29000945011981",
+  "notas_extraccion": [
+    "El convenio está estructurado en 9 secciones diferentes, cada una con sus propias tablas salariales y clasificaciones de establecimientos.",
+    "Las tablas salariales de 2025 son definitivas, las de 2026 son provisionales.",
+    "Los salarios varían significativamente según la sección del convenio y el tipo/categoría de establecimiento.",
+    "En la Sección Tercera (Restaurantes), los salarios se presentan con dos columnas: 'I' (Inicial) y 'G' (Garantizado).",
+    "El convenio no especifica explícitamente artículos sobre horas extraordinarias, periodo de prueba ni vacaciones en el texto proporcionado.",
+    "La clasificación de establecimientos varía por sección: hoteles por estrellas (5*, 4*, 3*, 2*, 1*), restaurantes por categorías (Lujo, Primera, Segunda, Tercera, Cuarta), cafeterías por categorías (Especial, Primera, Segunda), etc.",
+    "Existe una categoría específica de 'Catering' dentro de la Sección Tercera con su propia tabla salarial por grupos (I a VII).",
+    "El salario mínimo del sector es de 1.212,32 euros según el Artículo 33.",
+    "No se han encontrado referencias explícitas a jornada laboral, distribución irregular, horas extraordinarias, periodo de prueba ni días de vacaciones en las páginas proporcionadas del convenio."
+  ],
+  "valores_posibles": {
+    "tipo_contrato": [
+      "indefinido",
+      "temporal",
+      "fijo discontinuo",
+      "formacion",
+      "practicas"
+    ],
+    "jornada_laboral": ["completa", "parcial", "media jornada"],
+    "seccion_convenio": [
+      "Sección Primera - Hoteles y Apartamentos",
+      "Sección Segunda - Hostales y Pensiones",
+      "Sección Tercera - Restaurantes y Catering",
+      "Sección Cuarta - Cafeterías",
+      "Sección Quinta - Bares Americanos, Wiskerías, Cafés, Bares, Cervecerías, Chocolaterías, Heladerías",
+      "Sección Sexta - Casinos, Salas de Fiestas y Discotecas",
+      "Sección Séptima - Tabernas",
+      "Sección Octava - Casinos Personal de Oficina",
+      "Sección Novena - Salones de Billar"
+    ],
+    "antiguedad_empresa": [
+      "0-5 años",
+      "6-10 años",
+      "11-20 años",
+      "más de 20 años"
+    ],
+    "tipo_establecimiento": [
+      "Hotel 5 estrellas",
+      "Hotel 4 estrellas",
+      "Hotel 3 estrellas",
+      "Hotel 2 estrellas Costa",
+      "Hotel 1 estrella Costa",
+      "Hostal 2 estrellas Interior",
+      "Hostal 1 estrella Interior",
+      "Hostal 3 estrellas",
+      "Hostal 2 estrellas",
+      "Hostal 1 estrella",
+      "Fonda",
+      "Restaurante Lujo",
+      "Restaurante Primera",
+      "Restaurante Segunda",
+      "Restaurante Tercera",
+      "Restaurante Cuarta",
+      "Cafetería Especial",
+      "Cafetería Primera",
+      "Cafetería Segunda",
+      "Bar Americano",
+      "Wiskería",
+      "Taberna",
+      "Café",
+      "Bar",
+      "Cervecería",
+      "Chocolatería",
+      "Heladería",
+      "Casino 1ª y 2ª",
+      "Casino 3ª y 4ª",
+      "Sala de Fiestas",
+      "Discoteca",
+      "Salón de Billar",
+      "Catering"
+    ],
+    "categoria_profesional": [
+      "Jefe de Cocina",
+      "Segundo Jefe de Cocina",
+      "Jefe Partida",
+      "Cocinero/a",
+      "Pizzero/a",
+      "Ayudante Cocinero",
+      "Repartidor",
+      "Repostero/a",
+      "Oficial Repostero",
+      "Ayudante Repostero",
+      "Cafetero/a",
+      "Ayudante Cafetero",
+      "Encargado Economato y Bodega",
+      "Bodeguero/a",
+      "Ayudante Economato y Bodega",
+      "Marmitón",
+      "Pinche",
+      "Fregadores",
+      "Personal Platería",
+      "Panadería",
+      "Jefe de Comedor",
+      "Maestro",
+      "Segundo Jefe Comedor",
+      "Jefe de Sector",
+      "Camarero/a",
+      "Sumiller",
+      "Ayudante Camarero",
+      "Contable General",
+      "Oficial Contabilidad",
+      "Cajero Comedor",
+      "Interventor",
+      "Telefonista 1º",
+      "Telefonista 2º",
+      "Auxiliar Oficinas",
+      "Portero Servicios",
+      "Encargada Lencería",
+      "Portero de Acceso",
+      "Vigilante de Noche",
+      "Botones",
+      "Planchadora Diario",
+      "Costurera Zurcidora",
+      "Lavandera-Lencera",
+      "Limpiadora",
+      "Primer Encargado",
+      "Segundo Encargado",
+      "Dependiente",
+      "Ayudante",
+      "Auxiliar de Caja",
+      "Mozo Almacén",
+      "Planchista",
+      "Ayudante Planchista",
+      "Mecánico Calefactor",
+      "Portero",
+      "Fregadora-Limpiadora",
+      "Contable",
+      "Cajero",
+      "Auxiliar",
+      "Barman",
+      "Segundo Barman",
+      "Ayudante Barman",
+      "Jefe de Sala",
+      "Dependiente de Primera",
+      "Dependiente de Segunda",
+      "Primer Encargado Mostrador",
+      "Segundo Encargado Mostrador",
+      "Jefe de Primera",
+      "Jefe de Segunda",
+      "Oficial Primera",
+      "Oficial Segunda",
+      "Cobrador",
+      "Conserje",
+      "Telefonista",
+      "Ordenanza Salón",
+      "Jardinero",
+      "Encargado de Sala",
+      "Mozo de Billar",
+      "Segundo Jefe de Sala",
+      "Jefe de Rango",
+      "Ayudante Casado",
+      "Primer Barman",
+      "Taquillero",
+      "Pinchadiscos",
+      "Electricista",
+      "Aprendiz Mayor de 18 Años",
+      "Aprendiz Menor de 18 Años"
+    ]
+  },
+  "tablas_salariales": {
+    "num_pagas": 14,
+    "pagas_extra": 2,
+    "ano_referencia": "2025",
+    "revision_salarial": "Tablas definitivas 2025, provisionales 2026"
+  },
+  "ambito_territorial": "Málaga y Provincia",
+  "variables_criticas": [
+    "categoria_profesional",
+    "tipo_establecimiento",
+    "seccion_convenio",
+    "tipo_contrato",
+    "jornada_laboral",
+    "antiguedad_empresa"
+  ],
+  "variables_especificas": {
+    "seccion_convenio": [
+      "Sección Primera - Hoteles y Apartamentos",
+      "Sección Segunda - Hostales y Pensiones",
+      "Sección Tercera - Restaurantes y Catering",
+      "Sección Cuarta - Cafeterías",
+      "Sección Quinta - Bares Americanos, Wiskerías, Cafés, Bares, Cervecerías, Chocolaterías, Heladerías",
+      "Sección Sexta - Casinos, Salas de Fiestas y Discotecas",
+      "Sección Séptima - Tabernas",
+      "Sección Octava - Casinos Personal de Oficina",
+      "Sección Novena - Salones de Billar"
+    ]
+  },
+  "mapeo_establecimientos": {},
+  "categorias_profesionales": [
+    {
+      "nivel": "I",
+      "nombre": "Jefe de Cocina",
+      "salarios": {
+        "Lujo": 1655.53,
+        "Cuarta": 1502.31,
+        "Primera": 1639.56,
+        "Segunda": 1607.69,
+        "Tercera": 1502.31
+      },
+      "sinonimos": ["Jefes de Cocina"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "II",
+      "nombre": "Segundo Jefe de Cocina",
+      "salarios": {
+        "Lujo": 1607.69,
+        "Cuarta": 1443.99,
+        "Primera": 1582.07,
+        "Segunda": 1559.76,
+        "Tercera": 1443.99
+      },
+      "sinonimos": ["Segundos Jefes de Cocina"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Jefe Partida",
+      "salarios": {
+        "Lujo": 1559.76,
+        "Cuarta": 1438.41,
+        "Primera": 1543.8,
+        "Segunda": 1527.82,
+        "Tercera": 1438.41
+      },
+      "sinonimos": ["Jefes Partida", "Jefe de Partida", "Jefes de Partida"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Cocinero/a",
+      "salarios": {
+        "Lujo": 1511.88,
+        "Cuarta": 1422.42,
+        "Primera": 1495.85,
+        "Segunda": 1479.99,
+        "Tercera": 1422.42
+      },
+      "sinonimos": ["Cocinero", "Cocinera", "Cocineros", "Cocineras"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Pizzero/a",
+      "salarios": {
+        "Lujo": 1511.88,
+        "Cuarta": 1422.42,
+        "Primera": 1495.85,
+        "Segunda": 1479.99,
+        "Tercera": 1422.42
+      },
+      "sinonimos": ["Pizzero", "Pizzera", "Pizzeros", "Pizzeras"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Ayudante Cocinero",
+      "salarios": {
+        "Lujo": 1495.85,
+        "Cuarta": 1384.46,
+        "Primera": 1479.99,
+        "Segunda": 1447.97,
+        "Tercera": 1384.46
+      },
+      "sinonimos": [
+        "Ayudante de Cocinero",
+        "Ayudantes Cocinero",
+        "Ayudantes de Cocinero"
+      ],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Repartidor",
+      "salarios": {
+        "Lujo": 1495.85,
+        "Cuarta": 1384.46,
+        "Primera": 1479.99,
+        "Segunda": 1447.97,
+        "Tercera": 1384.46
+      },
+      "sinonimos": ["Repartidores", "Repartidora", "Repartidoras"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "II",
+      "nombre": "Repostero/a",
+      "salarios": {
+        "Lujo": 1607.69,
+        "Primera": 1582.07,
+        "Segunda": 1559.76
+      },
+      "sinonimos": ["Repostero", "Repostera", "Reposteros", "Reposteras"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Oficial Repostero",
+      "salarios": {
+        "Lujo": 1559.76,
+        "Primera": 1543.8,
+        "Segunda": 1527.82
+      },
+      "sinonimos": ["Oficial de Repostero", "Oficiales Repostero"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Ayudante Repostero",
+      "salarios": {
+        "Lujo": 1495.85,
+        "Primera": 1479.99,
+        "Segunda": 1447.97
+      },
+      "sinonimos": ["Ayudante de Repostero", "Ayudantes Repostero"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Cafetero/a",
+      "salarios": {
+        "Lujo": 1511.88,
+        "Primera": 1495.85,
+        "Segunda": 1479.99
+      },
+      "sinonimos": ["Cafetero", "Cafetera", "Cafeteros", "Cafeteras"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Ayudante Cafetero",
+      "salarios": {
+        "Lujo": 1495.85,
+        "Primera": 1479.99,
+        "Segunda": 1447.97
+      },
+      "sinonimos": ["Ayudante de Cafetero", "Ayudantes Cafetero"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "II",
+      "nombre": "Encargado Economato y Bodega",
+      "salarios": {
+        "Lujo": 1607.69,
+        "Cuarta": 1438.41,
+        "Primera": 1582.07,
+        "Segunda": 1559.76,
+        "Tercera": 1438.41
+      },
+      "sinonimos": [
+        "Encargado de Economato y Bodega",
+        "Encargada Economato y Bodega",
+        "Encargada de Economato y Bodega"
+      ],
+      "area_funcional": "Economato"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Bodeguero/a",
+      "salarios": {
+        "Lujo": 1511.88,
+        "Primera": 1495.85,
+        "Segunda": 1479.99
+      },
+      "sinonimos": ["Bodeguero", "Bodeguera", "Bodegueros", "Bodegueras"],
+      "area_funcional": "Economato"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Ayudante Economato y Bodega",
+      "salarios": {
+        "Lujo": 1495.85,
+        "Primera": 1479.99,
+        "Segunda": 1447.97
+      },
+      "sinonimos": [
+        "Ayudante de Economato y Bodega",
+        "Ayudantes Economato y Bodega"
+      ],
+      "area_funcional": "Economato"
+    },
+    {
+      "nivel": "V",
+      "nombre": "Marmitón",
+      "salarios": {
+        "Lujo": 1422.42,
+        "Primera": 1422.42,
+        "Segunda": 1422.42
+      },
+      "sinonimos": ["Marmitones"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "V",
+      "nombre": "Pinche",
+      "salarios": {
+        "Lujo": 1422.42,
+        "Cuarta": 1384.46,
+        "Primera": 1422.42,
+        "Segunda": 1422.42,
+        "Tercera": 1384.46
+      },
+      "sinonimos": ["Pinches"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "V",
+      "nombre": "Fregadores",
+      "salarios": {
+        "Lujo": 1422.42,
+        "Cuarta": 1384.46,
+        "Primera": 1422.42,
+        "Segunda": 1422.42,
+        "Tercera": 1384.46
+      },
+      "sinonimos": ["Fregador", "Fregadora", "Fregadoras"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Personal Platería",
+      "salarios": {
+        "Lujo": 1495.85,
+        "Cuarta": 1384.46,
+        "Primera": 1479.99,
+        "Segunda": 1447.97,
+        "Tercera": 1384.46
+      },
+      "sinonimos": ["Personal de Platería"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Panadería",
+      "salarios": {
+        "Lujo": 1559.76,
+        "Primera": 1543.8,
+        "Segunda": 1527.82
+      },
+      "sinonimos": ["Panadero", "Panadera", "Panaderos", "Panaderas"],
+      "area_funcional": "Cocina"
+    },
+    {
+      "nivel": "I",
+      "nombre": "Jefe de Comedor",
+      "salarios": {
+        "Lujo": 1655.54,
+        "Cuarta": 1502.74,
+        "Primera": 1644.46,
+        "Segunda": 1607.62,
+        "Tercera": 1502.74
+      },
+      "sinonimos": ["Jefes de Comedor", "Maestro", "Maestra"],
+      "area_funcional": "Sala"
+    },
+    {
+      "nivel": "II",
+      "nombre": "Segundo Jefe Comedor",
+      "salarios": {
+        "Lujo": 1607.62,
+        "Cuarta": 1438.42,
+        "Primera": 1582.08,
+        "Segunda": 1559.65,
+        "Tercera": 1438.42
+      },
+      "sinonimos": ["Segundo Jefe de Comedor", "Segundos Jefes Comedor"],
+      "area_funcional": "Sala"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Jefe de Sector",
+      "salarios": {
+        "Lujo": 1559.65,
+        "Cuarta": 1438.42,
+        "Primera": 1543.8,
+        "Segunda": 1527.86,
+        "Tercera": 1438.42
+      },
+      "sinonimos": ["Jefes de Sector"],
+      "area_funcional": "Sala"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Camarero/a",
+      "salarios": {
+        "Lujo": 1511.88,
+        "Cuarta": 1406.44,
+        "Primera": 1496.07,
+        "Segunda": 1463.9,
+        "Tercera": 1406.44
+      },
+      "sinonimos": [
+        "Camarero",
+        "Camarera",
+        "Camareros",
+        "Camareras",
+        "Dependiente de Cafetería",
+        "Dependiente de 1a"
+      ],
+      "area_funcional": "Sala"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Sumiller",
+      "salarios": {
+        "Lujo": 1559.65,
+        "Primera": 1543.8,
+        "Segunda": 1527.86
+      },
+      "sinonimos": ["Sumilleres"],
+      "area_funcional": "Sala"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Ayudante Camarero",
+      "salarios": {
+        "Lujo": 1479.91,
+        "Cuarta": 1384.46,
+        "Primera": 1463.9,
+        "Segunda": 1447.96,
+        "Tercera": 1384.46
+      },
+      "sinonimos": ["Ayudante de Camarero", "Ayudantes Camarero"],
+      "area_funcional": "Sala"
+    },
+    {
+      "nivel": "I",
+      "nombre": "Contable General",
+      "salarios": {
+        "Lujo": 1655.53,
+        "Primera": 1639.91,
+        "Segunda": 1607.7
+      },
+      "sinonimos": ["Contable", "Contables Generales"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Oficial Contabilidad",
+      "salarios": {
+        "Lujo": 1559.76,
+        "Primera": 1543.83,
+        "Segunda": 1527.82
+      },
+      "sinonimos": ["Oficial de Contabilidad", "Oficiales Contabilidad"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Cajero Comedor",
+      "salarios": {
+        "Lujo": 1511.88,
+        "Primera": 1495.83,
+        "Segunda": 1480
+      },
+      "sinonimos": ["Cajero de Comedor", "Cajera Comedor", "Cajera de Comedor"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "II",
+      "nombre": "Interventor",
+      "salarios": {
+        "Lujo": 1607.7,
+        "Primera": 1581.99,
+        "Segunda": 1559.76
+      },
+      "sinonimos": ["Interventores", "Interventora", "Interventoras"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Telefonista 1º",
+      "salarios": {
+        "Lujo": 1559.76,
+        "Primera": 1543.83,
+        "Segunda": 1527.82
+      },
+      "sinonimos": ["Telefonista Primera", "Telefonistas 1º"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Telefonista 2º",
+      "salarios": {
+        "Lujo": 1480,
+        "Primera": 1463.98,
+        "Segunda": 1448
+      },
+      "sinonimos": ["Telefonista Segunda", "Telefonistas 2º"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Auxiliar Oficinas",
+      "salarios": {
+        "Lujo": 1480,
+        "Primera": 1463.98,
+        "Segunda": 1448
+      },
+      "sinonimos": ["Auxiliar de Oficinas", "Auxiliares Oficinas"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Portero Servicios",
+      "salarios": {
+        "Lujo": 1480,
+        "Primera": 1463.98,
+        "Segunda": 1448
+      },
+      "sinonimos": [
+        "Portero de Servicios",
+        "Portera Servicios",
+        "Portera de Servicios"
+      ],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Encargada Lencería",
+      "salarios": {
+        "Lujo": 1559.76,
+        "Primera": 1543.83,
+        "Segunda": 1527.82,
+        "Tercera": 1527.82
+      },
+      "sinonimos": [
+        "Encargada de Lencería",
+        "Encargado Lencería",
+        "Encargado de Lencería"
+      ],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "V",
+      "nombre": "Portero de Acceso",
+      "salarios": {
+        "Lujo": 1422.45,
+        "Primera": 1422.45,
+        "Segunda": 1422.45
+      },
+      "sinonimos": ["Portero Acceso", "Portera de Acceso", "Portera Acceso"],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "V",
+      "nombre": "Vigilante de Noche",
+      "salarios": {
+        "Lujo": 1422.45,
+        "Primera": 1422.45,
+        "Segunda": 1422.45
+      },
+      "sinonimos": ["Vigilante Nocturno", "Vigilantes de Noche"],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "V",
+      "nombre": "Botones",
+      "salarios": {
+        "Lujo": 1422.45,
+        "Primera": 1422.45,
+        "Segunda": 1422.45
+      },
+      "sinonimos": ["Botones Mayor de 18 Años"],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "V",
+      "nombre": "Planchadora Diario",
+      "salarios": {
+        "Lujo": 1422.45,
+        "Cuarta": 1422.45,
+        "Primera": 1422.45,
+        "Segunda": 1422.45,
+        "Tercera": 1422.45
+      },
+      "sinonimos": ["Planchadora", "Planchador Diario", "Planchador"],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "V",
+      "nombre": "Costurera Zurcidora",
+      "salarios": {
+        "Lujo": 1422.45,
+        "Cuarta": 1422.45,
+        "Primera": 1422.45,
+        "Segunda": 1422.45,
+        "Tercera": 1422.45
+      },
+      "sinonimos": ["Costurera", "Costurero Zurcidor", "Costurero"],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "V",
+      "nombre": "Lavandera-Lencera",
+      "salarios": {
+        "Lujo": 1422.45,
+        "Cuarta": 1422.45,
+        "Primera": 1422.45,
+        "Segunda": 1422.45,
+        "Tercera": 1422.45
+      },
+      "sinonimos": ["Lavandera", "Lencera", "Lavandero-Lencero", "Lavandero"],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "V",
+      "nombre": "Limpiadora",
+      "salarios": {
+        "Lujo": 1422.45,
+        "Cuarta": 1422.45,
+        "Primera": 1422.45,
+        "Segunda": 1422.45,
+        "Tercera": 1422.45
+      },
+      "sinonimos": [
+        "Limpiador",
+        "Limpiadoras",
+        "Limpiadores",
+        "Limpiadora Jornada Completa",
+        "Limpiador Jornada Completa"
+      ],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "I",
+      "nombre": "Primer Encargado",
+      "salarios": {
+        "Primera": 1639.54,
+        "Segunda": 1607.7,
+        "Especial": 1655.53
+      },
+      "sinonimos": [
+        "Primer Encargado Mostrador",
+        "Primera Encargada",
+        "Primera Encargada Mostrador"
+      ],
+      "area_funcional": "Mostrador"
+    },
+    {
+      "nivel": "II",
+      "nombre": "Segundo Encargado",
+      "salarios": {
+        "Primera": 1561.55,
+        "Segunda": 1559.8,
+        "Especial": 1607.7
+      },
+      "sinonimos": [
+        "Segundo Encargado Mostrador",
+        "Segunda Encargada",
+        "Segunda Encargada Mostrador"
+      ],
+      "area_funcional": "Mostrador"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Dependiente",
+      "salarios": {
+        "Primera": 1543.82,
+        "Segunda": 1527.81,
+        "Especial": 1559.8
+      },
+      "sinonimos": [
+        "Dependientes",
+        "Dependiente de Primera",
+        "Dependiente de Segunda"
+      ],
+      "area_funcional": "Mostrador"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Ayudante",
+      "salarios": {
+        "Primera": 1463.99,
+        "Segunda": 1448,
+        "Especial": 1480.01
+      },
+      "sinonimos": ["Ayudantes"],
+      "area_funcional": "Mostrador"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Auxiliar de Caja",
+      "salarios": {
+        "Primera": 1495.83,
+        "Segunda": 1464.01,
+        "Especial": 1511.89
+      },
+      "sinonimos": ["Auxiliar Caja", "Auxiliares de Caja"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Mozo Almacén",
+      "salarios": {
+        "Primera": 1463.99,
+        "Segunda": 1448,
+        "Especial": 1480.01
+      },
+      "sinonimos": ["Mozo de Almacén", "Moza Almacén", "Moza de Almacén"],
+      "area_funcional": "Almacén"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Planchista",
+      "salarios": {
+        "Primera": 1495.83,
+        "Segunda": 1480.01,
+        "Especial": 1511.89
+      },
+      "sinonimos": ["Planchistas"],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Ayudante Planchista",
+      "salarios": {
+        "Primera": 1463.99,
+        "Segunda": 1448,
+        "Especial": 1480.01
+      },
+      "sinonimos": ["Ayudante de Planchista", "Ayudantes Planchista"],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Mecánico Calefactor",
+      "salarios": {
+        "Primera": 1495.83,
+        "Segunda": 1480.01,
+        "Especial": 1511.89
+      },
+      "sinonimos": ["Mecánico de Calefactor", "Mecánicos Calefactor"],
+      "area_funcional": "Mantenimiento"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Portero",
+      "salarios": {
+        "Primera": 1463.99,
+        "Segunda": 1448,
+        "Especial": 1480.01
+      },
+      "sinonimos": ["Portera", "Porteros", "Porteras"],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "V",
+      "nombre": "Fregadora-Limpiadora",
+      "salarios": {
+        "Primera": 1454.46,
+        "Segunda": 1454.46,
+        "Especial": 1454.46
+      },
+      "sinonimos": ["Fregadora", "Fregador-Limpiador", "Fregador"],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "I",
+      "nombre": "Contable",
+      "salarios": {
+        "Primera": 1639.54,
+        "Segunda": 1607.7,
+        "Especial": 1655.53
+      },
+      "sinonimos": ["Contables"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "II",
+      "nombre": "Cajero",
+      "salarios": {
+        "Primera": 1561.55,
+        "Segunda": 1559.8,
+        "Especial": 1607.7
+      },
+      "sinonimos": ["Cajera", "Cajeros", "Cajeras"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Auxiliar",
+      "salarios": {
+        "Primera": 1463.99,
+        "Segunda": 1448,
+        "Especial": 1480.01
+      },
+      "sinonimos": ["Auxiliares"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "I",
+      "nombre": "Barman",
+      "sinonimos": ["Barmans"],
+      "area_funcional": "Barra",
+      "salario_base_mensual": 1655.53
+    },
+    {
+      "nivel": "II",
+      "nombre": "Segundo Barman",
+      "sinonimos": ["Segundos Barman"],
+      "area_funcional": "Barra",
+      "salario_base_mensual": 1607.7
+    },
+    {
+      "nivel": "III",
+      "nombre": "Ayudante Barman",
+      "sinonimos": ["Ayudante de Barman", "Ayudantes Barman"],
+      "area_funcional": "Barra",
+      "salario_base_mensual": 1559.76
+    },
+    {
+      "nivel": "I",
+      "nombre": "Jefe de Sala",
+      "salarios": {
+        "Lujo": 1655.53,
+        "Cuarta": 1607.7,
+        "Primera": 1639.54,
+        "Segunda": 1607.7,
+        "Tercera": 1607.7
+      },
+      "sinonimos": ["Jefes de Sala"],
+      "area_funcional": "Sala"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Dependiente de Primera",
+      "sinonimos": ["Dependientes de Primera"],
+      "area_funcional": "Sala",
+      "salario_base_mensual": 1225.68
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Dependiente de Segunda",
+      "sinonimos": ["Dependientes de Segunda"],
+      "area_funcional": "Sala",
+      "salario_base_mensual": 1225.68
+    },
+    {
+      "nivel": "II",
+      "nombre": "Encargado Almacén",
+      "salarios": {
+        "Primera": 1561.55,
+        "Segunda": 1559.8,
+        "Especial": 1607.7
+      },
+      "sinonimos": [
+        "Encargado de Almacén",
+        "Encargada Almacén",
+        "Encargada de Almacén"
+      ],
+      "area_funcional": "Almacén"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Telefonista",
+      "salarios": {
+        "Primera": 1463.99,
+        "Segunda": 1448,
+        "Especial": 1480.01
+      },
+      "sinonimos": ["Telefonistas"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "I",
+      "nombre": "Jefe de Primera",
+      "salarios": {
+        "1ª y 2ª": 1582.4,
+        "3ª y 4ª": 1532.58
+      },
+      "sinonimos": ["Jefes de Primera"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "II",
+      "nombre": "Jefe de Segunda",
+      "salarios": {
+        "1ª y 2ª": 1532.58,
+        "3ª y 4ª": 1500.67
+      },
+      "sinonimos": ["Jefes de Segunda"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Oficial Primera",
+      "salarios": {
+        "1ª y 2ª": 1513.23,
+        "3ª y 4ª": 1487.48
+      },
+      "sinonimos": ["Oficial de Primera", "Oficiales Primera"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Oficial Segunda",
+      "salarios": {
+        "1ª y 2ª": 1487.48,
+        "3ª y 4ª": 1468.74
+      },
+      "sinonimos": ["Oficial de Segunda", "Oficiales Segunda"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Cobrador",
+      "salarios": {
+        "1ª y 2ª": 1487.48,
+        "3ª y 4ª": 1468.73
+      },
+      "sinonimos": ["Cobradora", "Cobradores", "Cobradoras"],
+      "area_funcional": "Administración"
+    },
+    {
+      "nivel": "III",
+      "nombre": "Conserje",
+      "salarios": {
+        "1ª y 2ª": 1543.8,
+        "3ª y 4ª": 1511.88
+      },
+      "sinonimos": ["Conserjes"],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Ordenanza Salón",
+      "salarios": {
+        "1ª y 2ª": 1532.61,
+        "3ª y 4ª": 1468.73
+      },
+      "sinonimos": ["Ordenanza de Salón", "Ordenanzas Salón"],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Jardinero",
+      "salarios": {
+        "1ª y 2ª": 1532.61,
+        "3ª y 4ª": 1468.73
+      },
+      "sinonimos": ["Jardinera", "Jardineros", "Jardineras"],
+      "area_funcional": "Servicios"
+    },
+    {
+      "nivel": "I",
+      "nombre": "Encargado de Sala",
+      "sinonimos": ["Encargada de Sala", "Encargados de Sala"],
+      "area_funcional": "Sala",
+      "salario_base_mensual": 1546.19
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Mozo de Billar",
+      "sinonimos": ["Mozo de Salón", "Moza de Billar", "Moza de Salón"],
+      "area_funcional": "Sala",
+      "salario_base_mensual": 1455.96
+    },
+    {
+      "nivel": "II",
+      "nombre": "Segundo Jefe de Sala",
+      "sinonimos": ["Segundos Jefes de Sala"],
+      "area_funcional": "Sala",
+      "salario_base_mensual": 1683.39
+    },
+    {
+      "nivel": "III",
+      "nombre": "Jefe de Rango",
+      "sinonimos": ["Jefes de Rango"],
+      "area_funcional": "Sala",
+      "salario_base_mensual": 1621.35
+    },
+    {
+      "nivel": "IV",
+      "nombre": "Ayudante Casado",
+      "sinonimos": ["Ayudante", "Ayudantes Casado"],
+      "area_funcional": "Sala",
+      "salario_base_mensual": 1591.65
+    },
+    {
+      "nivel": "I",
+      "nombre": "Primer Barman",
+      "sinonimos": ["Primeros Barman"],
+      "area_funcional": "Barra",
+      "salario_base_mensual": 1683.39
+    },
+    {
+      "nivel": "III",
+      "nombre": "Taquillero",
+      "sinonimos": ["Taquillera", "Taquilleros", "Taquilleras"],
+      "area_funcional": "Administración",
+      "salario_base_mensual": 1621.35
+    },
+    {
+      "nivel": "III",
+      "nombre": "Pinchadiscos",
+      "sinonimos": ["DJ", "Disc Jockey"],
+      "area_funcional": "Entretenimiento",
+      "salario_base_mensual": 1621.35
+    },
+    {
+      "nivel": "II",
+      "nombre": "Electricista",
+      "sinonimos": ["Electricistas"],
+      "area_funcional": "Mantenimiento",
+      "salario_base_mensual": 1683.39
+    },
+    {
+      "nivel": "VII",
+      "nombre": "Aprendiz Mayor de 18 Años",
+      "sinonimos": ["Aprendiz +18", "Aprendices Mayor de 18 Años"],
+      "area_funcional": "Formación",
+      "salario_base_mensual": 1041.83
+    },
+    {
+      "nivel": "VII",
+      "nombre": "Aprendiz Menor de 18 Años",
+      "sinonimos": ["Aprendiz -18", "Aprendices Menor de 18 Años"],
+      "area_funcional": "Formación",
+      "salario_base_mensual": 842.55
+    }
+  ]
+}

@@ -1,0 +1,751 @@
+{
+  "ambito": "estatal",
+  "jornada": {
+    "articulo": "Articulo 20",
+    "horas_anuales": 1800,
+    "distribucion_irregular": true
+  },
+  "convenio": "XIX Convenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública",
+  "vigencia": {
+    "fin": "2027",
+    "inicio": "2025",
+    "prorroga_automatica": true
+  },
+  "vacaciones": {
+    "articulo": "Articulo 21",
+    "dias_laborables": 23
+  },
+  "horas_extra": {
+    "articulo": "Articulo 29",
+    "compensacion_descanso": true
+  },
+  "complementos": [
+    {
+      "tipo": "cantidad_fija",
+      "nombre": "Plus Convenio",
+      "articulo": "Articulo 31",
+      "condicion": "Aplicable a todos los trabajadores",
+      "base_calculo": "Segun tablas salariales por area/grupo/nivel"
+    },
+    {
+      "tipo": "trienio",
+      "valor": 5,
+      "nombre": "Complemento de Antiguedad",
+      "articulo": "Articulo 25",
+      "condicion": "Cinco trienios del 5% cada uno, tres trienios siguientes del 10% cada uno, un ultimo trienio del 5%",
+      "base_calculo": "Salario base del area/grupo/nivel"
+    },
+    {
+      "tipo": "cantidad_fija",
+      "valor": 17.68,
+      "nombre": "Complemento Trabajo a Distancia",
+      "articulo": "Articulo 41",
+      "condicion": "Solo para trabajadores en regimen de trabajo a distancia regular",
+      "base_calculo": "Mensual para jornada completa 100% trabajo a distancia"
+    }
+  ],
+  "nombre_corto": "Consultoria TI y Estudios Mercado",
+  "periodo_prueba": [
+    {
+      "articulo": "Articulo 10",
+      "duracion": "6 meses",
+      "tipo_trabajador": "Area 1 y 2 - Grupo A"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "6 meses",
+      "tipo_trabajador": "Area 1 y 2 - Grupo B"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "4 meses",
+      "tipo_trabajador": "Area 1 y 2 - Grupo C"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "3 meses",
+      "tipo_trabajador": "Area 1 y 2 - Grupo D"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "3 meses",
+      "tipo_trabajador": "Area 1 y 2 - Grupo E"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "6 meses",
+      "tipo_trabajador": "Area 3, 4 y 5 - Grupo A"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "6 meses",
+      "tipo_trabajador": "Area 3, 4 y 5 - Grupo B"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "6 meses",
+      "tipo_trabajador": "Area 3, 4 y 5 - Grupo C"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "6 meses",
+      "tipo_trabajador": "Area 3, 4 y 5 - Grupo D"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "3 meses",
+      "tipo_trabajador": "Area 3, 4 y 5 - Grupo E"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "6 meses",
+      "tipo_trabajador": "Area 6 - Grupo A"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "6 meses",
+      "tipo_trabajador": "Area 6 - Grupo B"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "3 meses",
+      "tipo_trabajador": "Area 6 - Grupo C"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "3 meses",
+      "tipo_trabajador": "Area 6 - Grupo D"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "3 meses",
+      "tipo_trabajador": "Area 6 - Grupo E contratos fijos discontinuos"
+    },
+    {
+      "articulo": "Articulo 10",
+      "duracion": "15 dias",
+      "tipo_trabajador": "Area 6 - Grupo E contratos eventuales"
+    }
+  ],
+  "codigo_convenio": "99001355011983",
+  "notas_extraccion": [
+    "El convenio establece salarios base mensuales que se calculan dividiendo el salario anual entre 14 pagas (12 mensualidades + 2 pagas extra)",
+    "Las tablas salariales incluyen tanto Salario Base como Plus Convenio. Los importes extraidos corresponden al Salario Base mensual (salario anual base / 14)",
+    "Existe una clausula de revision salarial para 2028 condicionada al IPC acumulado 2025-2027",
+    "El complemento de antiguedad se calcula sobre el salario base del area/grupo/nivel correspondiente",
+    "Para Area 6 Estudios de Mercado, el contrato tipo para Grupo E Nivel 2 es fijo-discontinuo",
+    "Las categorias Ad Personam (Titulado Grado Superior, Titulado Grado Medio, Delineante) solo aplican a trabajadores que ya las ostentaban antes de la entrada en vigor del convenio",
+    "El convenio incluye disposiciones especificas sobre trabajo a distancia, igualdad, prevencion de riesgos y conciliacion",
+    "Existe una disposicion adicional que garantiza que ningun salario sera inferior al SMI vigente, con diferencias minimas de 80 euros entre niveles",
+    "Para Area 3 Grupo E Nivel 2, tras 3 anos de servicios efectivos, el trabajador pasa automaticamente a Area 3 Grupo E Nivel 1"
+  ],
+  "valores_posibles": {
+    "tipo_contrato": [
+      "indefinido",
+      "temporal",
+      "fijo discontinuo",
+      "formacion",
+      "practicas"
+    ],
+    "area_funcional": [
+      "Area 1 - BPO y Administracion Interna",
+      "Area 2 - CAU",
+      "Area 3 - Programacion",
+      "Area 4 - Consultoria",
+      "Area 5 - Ciberseguridad",
+      "Area 6 - Estudios de Mercado"
+    ],
+    "jornada_laboral": ["completa", "parcial"],
+    "grupo_profesional": ["A", "B", "C", "D", "E"],
+    "nivel_profesional": ["1", "2", "3"],
+    "antiguedad_empresa": [
+      "0-3 anos",
+      "3-6 anos",
+      "6-9 anos",
+      "9-12 anos",
+      "12-15 anos",
+      "15-18 anos",
+      "18-21 anos",
+      "21-24 anos",
+      "mas de 24 anos"
+    ]
+  },
+  "tablas_salariales": {
+    "num_pagas": 14,
+    "pagas_extra": 2,
+    "ano_referencia": "2025",
+    "revision_salarial": "Clausula de revision salarial aplicable 2028: si el IPC acumulado 2025-2027 supera el incremento acumulado de tablas salariales, la tabla 2027 se actualizara con efectos 1 enero 2028 en el porcentaje equivalente a esa diferencia con tope del 2%"
+  },
+  "ambito_territorial": "Estatal",
+  "variables_criticas": [
+    "area_funcional",
+    "grupo_profesional",
+    "nivel_profesional",
+    "tipo_contrato",
+    "jornada_laboral",
+    "antiguedad_empresa"
+  ],
+  "variables_especificas": {},
+  "mapeo_establecimientos": {},
+  "categorias_profesionales": [
+    {
+      "grupo": "A",
+      "nivel": "1",
+      "nombre": "Grupo A Area 1",
+      "sinonimos": ["Grupo A Area 1 BPO", "A1GAN1"],
+      "area_funcional": "Area 1 - BPO y Administracion Interna",
+      "salario_base_mensual": 1558.21
+    },
+    {
+      "grupo": "B",
+      "nivel": "1",
+      "nombre": "Grupo B Nivel 1 Area 1",
+      "sinonimos": ["B1 Area 1", "A1GBN1"],
+      "area_funcional": "Area 1 - BPO y Administracion Interna",
+      "salario_base_mensual": 1429.67
+    },
+    {
+      "grupo": "B",
+      "nivel": "2",
+      "nombre": "Grupo B Nivel 2 Area 1",
+      "sinonimos": ["B2 Area 1", "A1GBN2"],
+      "area_funcional": "Area 1 - BPO y Administracion Interna",
+      "salario_base_mensual": 1294.38
+    },
+    {
+      "grupo": "C",
+      "nivel": "1",
+      "nombre": "Grupo C Nivel 1 Area 1",
+      "sinonimos": ["C1 Area 1", "A1GCN1"],
+      "area_funcional": "Area 1 - BPO y Administracion Interna",
+      "salario_base_mensual": 1224.12
+    },
+    {
+      "grupo": "C",
+      "nivel": "2",
+      "nombre": "Grupo C Nivel 2 Area 1",
+      "sinonimos": ["C2 Area 1", "A1GCN2"],
+      "area_funcional": "Area 1 - BPO y Administracion Interna",
+      "salario_base_mensual": 1218.78
+    },
+    {
+      "grupo": "C",
+      "nivel": "3",
+      "nombre": "Grupo C Nivel 3 Area 1",
+      "sinonimos": ["C3 Area 1", "A1GCN3"],
+      "area_funcional": "Area 1 - BPO y Administracion Interna",
+      "salario_base_mensual": 1212.64
+    },
+    {
+      "grupo": "D",
+      "nivel": "1",
+      "nombre": "Grupo D Nivel 1 Area 1",
+      "sinonimos": ["D1 Area 1", "A1GDN1"],
+      "area_funcional": "Area 1 - BPO y Administracion Interna",
+      "salario_base_mensual": 1206.4
+    },
+    {
+      "grupo": "D",
+      "nivel": "2",
+      "nombre": "Grupo D Nivel 2 Area 1",
+      "sinonimos": ["D2 Area 1", "A1GDN2"],
+      "area_funcional": "Area 1 - BPO y Administracion Interna",
+      "salario_base_mensual": 1201.14
+    },
+    {
+      "grupo": "D",
+      "nivel": "3",
+      "nombre": "Grupo D Nivel 3 Area 1",
+      "sinonimos": ["D3 Area 1", "A1GDN3"],
+      "area_funcional": "Area 1 - BPO y Administracion Interna",
+      "salario_base_mensual": 1189.31
+    },
+    {
+      "grupo": "E",
+      "nivel": "1",
+      "nombre": "Grupo E Nivel 1 Area 1",
+      "sinonimos": ["E1 Area 1", "A1GEN1"],
+      "area_funcional": "Area 1 - BPO y Administracion Interna",
+      "salario_base_mensual": 1189.26
+    },
+    {
+      "grupo": "E",
+      "nivel": "2",
+      "nombre": "Grupo E Nivel 2 Area 1",
+      "sinonimos": ["E2 Area 1", "A1GEN2"],
+      "area_funcional": "Area 1 - BPO y Administracion Interna",
+      "salario_base_mensual": 1184.11
+    },
+    {
+      "grupo": "A",
+      "nivel": "1",
+      "nombre": "Grupo A Area 2",
+      "sinonimos": ["Grupo A Area 2 CAU", "A2GAN1"],
+      "area_funcional": "Area 2 - CAU",
+      "salario_base_mensual": 1570.56
+    },
+    {
+      "grupo": "B",
+      "nivel": "1",
+      "nombre": "Grupo B Nivel 1 Area 2",
+      "sinonimos": ["B1 Area 2", "A2GBN1"],
+      "area_funcional": "Area 2 - CAU",
+      "salario_base_mensual": 1441.94
+    },
+    {
+      "grupo": "B",
+      "nivel": "2",
+      "nombre": "Grupo B Nivel 2 Area 2",
+      "sinonimos": ["B2 Area 2", "A2GBN2"],
+      "area_funcional": "Area 2 - CAU",
+      "salario_base_mensual": 1320.75
+    },
+    {
+      "grupo": "C",
+      "nivel": "1",
+      "nombre": "Grupo C Nivel 1 Area 2",
+      "sinonimos": ["C1 Area 2", "A2GCN1"],
+      "area_funcional": "Area 2 - CAU",
+      "salario_base_mensual": 1238.92
+    },
+    {
+      "grupo": "C",
+      "nivel": "2",
+      "nombre": "Grupo C Nivel 2 Area 2",
+      "sinonimos": ["C2 Area 2", "A2GCN2"],
+      "area_funcional": "Area 2 - CAU",
+      "salario_base_mensual": 1218.78
+    },
+    {
+      "grupo": "C",
+      "nivel": "3",
+      "nombre": "Grupo C Nivel 3 Area 2",
+      "sinonimos": ["C3 Area 2", "A2GCN3"],
+      "area_funcional": "Area 2 - CAU",
+      "salario_base_mensual": 1210.2
+    },
+    {
+      "grupo": "D",
+      "nivel": "1",
+      "nombre": "Grupo D Nivel 1 Area 2",
+      "sinonimos": ["D1 Area 2", "A2GDN1"],
+      "area_funcional": "Area 2 - CAU",
+      "salario_base_mensual": 1207.19
+    },
+    {
+      "grupo": "D",
+      "nivel": "2",
+      "nombre": "Grupo D Nivel 2 Area 2",
+      "sinonimos": ["D2 Area 2", "A2GDN2"],
+      "area_funcional": "Area 2 - CAU",
+      "salario_base_mensual": 1203.01
+    },
+    {
+      "grupo": "D",
+      "nivel": "3",
+      "nombre": "Grupo D Nivel 3 Area 2",
+      "sinonimos": ["D3 Area 2", "A2GDN3"],
+      "area_funcional": "Area 2 - CAU",
+      "salario_base_mensual": 1191.43
+    },
+    {
+      "grupo": "E",
+      "nivel": "1",
+      "nombre": "Grupo E Nivel 1 Area 2",
+      "sinonimos": ["E1 Area 2", "A2GEN1"],
+      "area_funcional": "Area 2 - CAU",
+      "salario_base_mensual": 1189.62
+    },
+    {
+      "grupo": "E",
+      "nivel": "2",
+      "nombre": "Grupo E Nivel 2 Area 2",
+      "sinonimos": ["E2 Area 2", "A2GEN2"],
+      "area_funcional": "Area 2 - CAU",
+      "salario_base_mensual": 1182.28
+    },
+    {
+      "grupo": "A",
+      "nivel": "1",
+      "nombre": "Grupo A Area 3",
+      "sinonimos": ["Grupo A Area 3 Programacion", "A3GAN1"],
+      "area_funcional": "Area 3 - Programacion",
+      "salario_base_mensual": 2143.3
+    },
+    {
+      "grupo": "B",
+      "nivel": "1",
+      "nombre": "Grupo B Nivel 1 Area 3",
+      "sinonimos": ["B1 Area 3", "A3GBN1"],
+      "area_funcional": "Area 3 - Programacion",
+      "salario_base_mensual": 2077.9
+    },
+    {
+      "grupo": "B",
+      "nivel": "2",
+      "nombre": "Grupo B Nivel 2 Area 3",
+      "sinonimos": ["B2 Area 3", "A3GBN2"],
+      "area_funcional": "Area 3 - Programacion",
+      "salario_base_mensual": 2016.74
+    },
+    {
+      "grupo": "C",
+      "nivel": "1",
+      "nombre": "Grupo C Nivel 1 Area 3",
+      "sinonimos": ["C1 Area 3", "A3GCN1"],
+      "area_funcional": "Area 3 - Programacion",
+      "salario_base_mensual": 1971.34
+    },
+    {
+      "grupo": "C",
+      "nivel": "2",
+      "nombre": "Grupo C Nivel 2 Area 3",
+      "sinonimos": ["C2 Area 3", "A3GCN2"],
+      "area_funcional": "Area 3 - Programacion",
+      "salario_base_mensual": 1842.78
+    },
+    {
+      "grupo": "C",
+      "nivel": "3",
+      "nombre": "Grupo C Nivel 3 Area 3",
+      "sinonimos": ["C3 Area 3", "A3GCN3"],
+      "area_funcional": "Area 3 - Programacion",
+      "salario_base_mensual": 1671.01
+    },
+    {
+      "grupo": "D",
+      "nivel": "1",
+      "nombre": "Grupo D Nivel 1 Area 3",
+      "sinonimos": ["D1 Area 3", "A3GDN1"],
+      "area_funcional": "Area 3 - Programacion",
+      "salario_base_mensual": 1415.18
+    },
+    {
+      "grupo": "D",
+      "nivel": "2",
+      "nombre": "Grupo D Nivel 2 Area 3",
+      "sinonimos": ["D2 Area 3", "A3GDN2"],
+      "area_funcional": "Area 3 - Programacion",
+      "salario_base_mensual": 1311.92
+    },
+    {
+      "grupo": "D",
+      "nivel": "3",
+      "nombre": "Grupo D Nivel 3 Area 3",
+      "sinonimos": ["D3 Area 3", "A3GDN3"],
+      "area_funcional": "Area 3 - Programacion",
+      "salario_base_mensual": 1285.43
+    },
+    {
+      "grupo": "E",
+      "nivel": "1",
+      "nombre": "Grupo E Nivel 1 Area 3",
+      "sinonimos": ["E1 Area 3", "A3GEN1"],
+      "area_funcional": "Area 3 - Programacion",
+      "salario_base_mensual": 1268.3
+    },
+    {
+      "grupo": "E",
+      "nivel": "2",
+      "nombre": "Grupo E Nivel 2 Area 3",
+      "sinonimos": ["E2 Area 3", "A3GEN2"],
+      "area_funcional": "Area 3 - Programacion",
+      "salario_base_mensual": 1235
+    },
+    {
+      "grupo": "A",
+      "nivel": "1",
+      "nombre": "Grupo A Area 4",
+      "sinonimos": ["Grupo A Area 4 Consultoria", "A4GAN1"],
+      "area_funcional": "Area 4 - Consultoria",
+      "salario_base_mensual": 2151.19
+    },
+    {
+      "grupo": "B",
+      "nivel": "1",
+      "nombre": "Grupo B Nivel 1 Area 4",
+      "sinonimos": ["B1 Area 4", "A4GBN1"],
+      "area_funcional": "Area 4 - Consultoria",
+      "salario_base_mensual": 2139.93
+    },
+    {
+      "grupo": "B",
+      "nivel": "2",
+      "nombre": "Grupo B Nivel 2 Area 4",
+      "sinonimos": ["B2 Area 4", "A4GBN2"],
+      "area_funcional": "Area 4 - Consultoria",
+      "salario_base_mensual": 2076.98
+    },
+    {
+      "grupo": "C",
+      "nivel": "1",
+      "nombre": "Grupo C Nivel 1 Area 4",
+      "sinonimos": ["C1 Area 4", "A4GCN1"],
+      "area_funcional": "Area 4 - Consultoria",
+      "salario_base_mensual": 2008.89
+    },
+    {
+      "grupo": "C",
+      "nivel": "2",
+      "nombre": "Grupo C Nivel 2 Area 4",
+      "sinonimos": ["C2 Area 4", "A4GCN2"],
+      "area_funcional": "Area 4 - Consultoria",
+      "salario_base_mensual": 1877.1
+    },
+    {
+      "grupo": "C",
+      "nivel": "3",
+      "nombre": "Grupo C Nivel 3 Area 4",
+      "sinonimos": ["C3 Area 4", "A4GCN3"],
+      "area_funcional": "Area 4 - Consultoria",
+      "salario_base_mensual": 1694.18
+    },
+    {
+      "grupo": "D",
+      "nivel": "1",
+      "nombre": "Grupo D Nivel 1 Area 4",
+      "sinonimos": ["D1 Area 4", "A4GDN1"],
+      "area_funcional": "Area 4 - Consultoria",
+      "salario_base_mensual": 1434.76
+    },
+    {
+      "grupo": "D",
+      "nivel": "2",
+      "nombre": "Grupo D Nivel 2 Area 4",
+      "sinonimos": ["D2 Area 4", "A4GDN2"],
+      "area_funcional": "Area 4 - Consultoria",
+      "salario_base_mensual": 1358.63
+    },
+    {
+      "grupo": "D",
+      "nivel": "3",
+      "nombre": "Grupo D Nivel 3 Area 4",
+      "sinonimos": ["D3 Area 4", "A4GDN3"],
+      "area_funcional": "Area 4 - Consultoria",
+      "salario_base_mensual": 1324.36
+    },
+    {
+      "grupo": "E",
+      "nivel": "1",
+      "nombre": "Grupo E Nivel 1 Area 4",
+      "sinonimos": ["E1 Area 4", "A4GEN1"],
+      "area_funcional": "Area 4 - Consultoria",
+      "salario_base_mensual": 1279.41
+    },
+    {
+      "grupo": "E",
+      "nivel": "2",
+      "nombre": "Grupo E Nivel 2 Area 4",
+      "sinonimos": ["E2 Area 4", "A4GEN2"],
+      "area_funcional": "Area 4 - Consultoria",
+      "salario_base_mensual": 1265.14
+    },
+    {
+      "grupo": "A",
+      "nivel": "1",
+      "nombre": "Grupo A Area 5",
+      "sinonimos": ["Grupo A Area 5 Ciberseguridad", "A5GAN1"],
+      "area_funcional": "Area 5 - Ciberseguridad",
+      "salario_base_mensual": 2473.7
+    },
+    {
+      "grupo": "B",
+      "nivel": "1",
+      "nombre": "Grupo B Nivel 1 Area 5",
+      "sinonimos": ["B1 Area 5", "A5GBN1"],
+      "area_funcional": "Area 5 - Ciberseguridad",
+      "salario_base_mensual": 2461.63
+    },
+    {
+      "grupo": "B",
+      "nivel": "2",
+      "nombre": "Grupo B Nivel 2 Area 5",
+      "sinonimos": ["B2 Area 5", "A5GBN2"],
+      "area_funcional": "Area 5 - Ciberseguridad",
+      "salario_base_mensual": 2388.59
+    },
+    {
+      "grupo": "C",
+      "nivel": "1",
+      "nombre": "Grupo C Nivel 1 Area 5",
+      "sinonimos": ["C1 Area 5", "A5GCN1"],
+      "area_funcional": "Area 5 - Ciberseguridad",
+      "salario_base_mensual": 2313.26
+    },
+    {
+      "grupo": "C",
+      "nivel": "2",
+      "nombre": "Grupo C Nivel 2 Area 5",
+      "sinonimos": ["C2 Area 5", "A5GCN2"],
+      "area_funcional": "Area 5 - Ciberseguridad",
+      "salario_base_mensual": 2160.67
+    },
+    {
+      "grupo": "C",
+      "nivel": "3",
+      "nombre": "Grupo C Nivel 3 Area 5",
+      "sinonimos": ["C3 Area 5", "A5GCN3"],
+      "area_funcional": "Area 5 - Ciberseguridad",
+      "salario_base_mensual": 1947.49
+    },
+    {
+      "grupo": "D",
+      "nivel": "1",
+      "nombre": "Grupo D Nivel 1 Area 5",
+      "sinonimos": ["D1 Area 5", "A5GDN1"],
+      "area_funcional": "Area 5 - Ciberseguridad",
+      "salario_base_mensual": 1623.25
+    },
+    {
+      "grupo": "D",
+      "nivel": "2",
+      "nombre": "Grupo D Nivel 2 Area 5",
+      "sinonimos": ["D2 Area 5", "A5GDN2"],
+      "area_funcional": "Area 5 - Ciberseguridad",
+      "salario_base_mensual": 1530.97
+    },
+    {
+      "grupo": "D",
+      "nivel": "3",
+      "nombre": "Grupo D Nivel 3 Area 5",
+      "sinonimos": ["D3 Area 5", "A5GDN3"],
+      "area_funcional": "Area 5 - Ciberseguridad",
+      "salario_base_mensual": 1487.24
+    },
+    {
+      "grupo": "E",
+      "nivel": "1",
+      "nombre": "Grupo E Nivel 1 Area 5",
+      "sinonimos": ["E1 Area 5", "A5GEN1"],
+      "area_funcional": "Area 5 - Ciberseguridad",
+      "salario_base_mensual": 1404.47
+    },
+    {
+      "grupo": "E",
+      "nivel": "2",
+      "nombre": "Grupo E Nivel 2 Area 5",
+      "sinonimos": ["E2 Area 5", "A5GEN2"],
+      "area_funcional": "Area 5 - Ciberseguridad",
+      "salario_base_mensual": 1388.8
+    },
+    {
+      "grupo": "A",
+      "nivel": "1",
+      "nombre": "Grupo A Area 6",
+      "sinonimos": ["Grupo A Area 6 Estudios Mercado", "A6GAN1"],
+      "area_funcional": "Area 6 - Estudios de Mercado",
+      "salario_base_mensual": 1558.21
+    },
+    {
+      "grupo": "B",
+      "nivel": "1",
+      "nombre": "Grupo B Nivel 1 Area 6",
+      "sinonimos": ["B1 Area 6", "A6GBN1"],
+      "area_funcional": "Area 6 - Estudios de Mercado",
+      "salario_base_mensual": 1429.67
+    },
+    {
+      "grupo": "B",
+      "nivel": "2",
+      "nombre": "Grupo B Nivel 2 Area 6",
+      "sinonimos": ["B2 Area 6", "A6GBN2"],
+      "area_funcional": "Area 6 - Estudios de Mercado",
+      "salario_base_mensual": 1294.38
+    },
+    {
+      "grupo": "C",
+      "nivel": "1",
+      "nombre": "Grupo C Nivel 1 Area 6",
+      "sinonimos": ["C1 Area 6", "A6GCN1"],
+      "area_funcional": "Area 6 - Estudios de Mercado",
+      "salario_base_mensual": 1224.12
+    },
+    {
+      "grupo": "C",
+      "nivel": "2",
+      "nombre": "Grupo C Nivel 2 Area 6",
+      "sinonimos": ["C2 Area 6", "A6GCN2"],
+      "area_funcional": "Area 6 - Estudios de Mercado",
+      "salario_base_mensual": 1218.78
+    },
+    {
+      "grupo": "C",
+      "nivel": "3",
+      "nombre": "Grupo C Nivel 3 Area 6",
+      "sinonimos": ["C3 Area 6", "A6GCN3"],
+      "area_funcional": "Area 6 - Estudios de Mercado",
+      "salario_base_mensual": 1212.64
+    },
+    {
+      "grupo": "D",
+      "nivel": "1",
+      "nombre": "Grupo D Nivel 1 Area 6",
+      "sinonimos": ["D1 Area 6", "A6GDN1"],
+      "area_funcional": "Area 6 - Estudios de Mercado",
+      "salario_base_mensual": 1206.4
+    },
+    {
+      "grupo": "D",
+      "nivel": "2",
+      "nombre": "Grupo D Nivel 2 Area 6",
+      "sinonimos": ["D2 Area 6", "A6GDN2"],
+      "area_funcional": "Area 6 - Estudios de Mercado",
+      "salario_base_mensual": 1201.14
+    },
+    {
+      "grupo": "D",
+      "nivel": "3",
+      "nombre": "Grupo D Nivel 3 Area 6",
+      "sinonimos": ["D3 Area 6", "A6GDN3"],
+      "area_funcional": "Area 6 - Estudios de Mercado",
+      "salario_base_mensual": 1189.31
+    },
+    {
+      "grupo": "E",
+      "nivel": "1",
+      "nombre": "Grupo E Nivel 1 Area 6",
+      "sinonimos": ["E1 Area 6", "A6GEN1"],
+      "area_funcional": "Area 6 - Estudios de Mercado",
+      "salario_base_mensual": 1189.26
+    },
+    {
+      "grupo": "E",
+      "nivel": "2",
+      "nombre": "Grupo E Nivel 2 Area 6",
+      "sinonimos": [
+        "E2 Area 6",
+        "A6GEN2",
+        "Entrevistador",
+        "Entrevistadora",
+        "Encuestador",
+        "Encuestadora"
+      ],
+      "area_funcional": "Area 6 - Estudios de Mercado",
+      "salario_base_mensual": 1183.99
+    },
+    {
+      "grupo": "Ad Personam",
+      "nivel": "Ad Personam",
+      "nombre": "Titulado de Grado Superior",
+      "sinonimos": ["TGS", "Titulado Grado Superior", "TGS AP"],
+      "area_funcional": "Todas",
+      "salario_base_mensual": 2076.98
+    },
+    {
+      "grupo": "Ad Personam",
+      "nivel": "Ad Personam",
+      "nombre": "Titulado de Grado Medio",
+      "sinonimos": ["TGM", "Titulado Grado Medio", "TGM AP"],
+      "area_funcional": "Todas",
+      "salario_base_mensual": 1481.43
+    },
+    {
+      "grupo": "Ad Personam",
+      "nivel": "Ad Personam",
+      "nombre": "Delineante",
+      "sinonimos": ["DEL", "DEL AP"],
+      "area_funcional": "Todas",
+      "salario_base_mensual": 1183.99
+    }
+  ]
+}
