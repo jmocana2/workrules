@@ -1,0 +1,86 @@
+# =============================================================================
+# EJEMPLO — muestra cómo queda un expected.yaml completo.
+# NO es un convenio real; los datos son ilustrativos para que veas la forma.
+# =============================================================================
+
+metadatos:
+  nombre: "Convenio Colectivo Ejemplo Sectorial 2025-2027"
+  codigo_regcon: "99999999012025"
+  codigo_familia: "99999999012025"
+  ambito_geografico: estatal
+  ambito_funcional: "sector ejemplo"
+  vigente_desde: "2025-01-01"
+  vigente_hasta: "2027-12-31"
+  es_version_actual: true
+  anos_publicados: [2025, 2026, 2027]
+  num_pagas: 14
+
+jornada:
+  horas_semanales: 40
+  horas_anuales: 1750
+  distribucion: "L-V, jornada intensiva julio-agosto"
+
+vacaciones:
+  dias_naturales: 30
+  observaciones: "no computan 25/12 ni 1/1"
+
+horas_extra:
+  limite_anual: 80
+  incremento_pct: 75
+  compensacion: ambas
+
+periodo_prueba:
+  meses_tecnicos: 6
+  meses_cualificados: 3
+  meses_resto: 1
+
+agregados:
+  num_categorias_total: 24
+  num_areas_funcionales: 3
+  num_grupos_profesionales: 4
+  tiene_complementos: true
+  tiene_pluses_transporte: true
+  tiene_dietas: true
+
+categorias_criticas:
+  # Alta: técnico titulado
+  - nombre: "Area 1 Grupo A Nivel 1"
+    grupo: "A"
+    nivel: "1"
+    area_funcional: "Area 1"
+    importes:
+      - { ano: 2025, unidad: anual, valor: 21851.83, concepto: salario_base, fuente: "pág. 34, tabla III col. 2025" }
+      - { ano: 2026, unidad: anual, valor: 22398.63, concepto: salario_base, fuente: "pág. 34, tabla III col. 2026" }
+      - { ano: 2027, unidad: anual, valor: 22958.60, concepto: salario_base, fuente: "pág. 34, tabla III col. 2027" }
+      - { ano: 2025, unidad: anual, valor: 1234.56, concepto: plus_convenio, fuente: "pág. 36, art. 22" }
+
+  # Media
+  - nombre: "Area 2 Grupo B Nivel 2"
+    grupo: "B"
+    nivel: "2"
+    area_funcional: "Area 2"
+    importes:
+      - { ano: 2025, unidad: anual, valor: 18500.00, concepto: salario_base, fuente: "pág. 34, tabla III" }
+      - { ano: 2026, unidad: anual, valor: 18962.50, concepto: salario_base, fuente: "pág. 34" }
+
+  # Baja
+  - nombre: "Auxiliar Administrativo"
+    grupo: "C"
+    nivel: "3"
+    area_funcional: "Area 3"
+    importes:
+      - { ano: 2025, unidad: anual, valor: 15120.00, concepto: salario_base, fuente: "pág. 35" }
+
+  # Con complementos particulares
+  - nombre: "Conductor con carné C+E"
+    grupo: "B"
+    nivel: "1"
+    area_funcional: "Area 2"
+    importes:
+      - { ano: 2025, unidad: anual, valor: 19200.00, concepto: salario_base, fuente: "pág. 35" }
+      - { ano: 2025, unidad: diario, valor: 32.50, concepto: dieta, fuente: "pág. 40, art. 28" }
+      - { ano: 2025, unidad: hora, valor: 0.29, concepto: kilometraje, fuente: "pág. 40" }
+
+notas:
+  - "Convenio ficticio de ejemplo — reemplazar con datos reales al transcribir."
+  - "El convenio real puede tener más conceptos salariales que los del subset."

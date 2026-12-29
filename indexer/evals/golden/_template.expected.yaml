@@ -1,0 +1,113 @@
+# =============================================================================
+# PLANTILLA expected.yaml — Golden set del indexer
+# =============================================================================
+# Copia este archivo dentro de la carpeta del convenio y renómbralo:
+#   indexer/evals/golden/<nombre>/expected.yaml
+#
+# Reglas de oro:
+#  1. Transcribe LITERAL lo que ponga el PDF. No calcules, no infieras.
+#     Si el PDF publica salario anual → unidad: anual. NO dividas por 14.
+#  2. Si un dato NO aparece en el PDF, DÉJALO SIN LLENAR (borra la línea).
+#     Nunca inventes. Es mejor que el eval falle por dato faltante que por
+#     dato inventado que contamine el golden.
+#  3. `codigo_familia` = null si el PDF no lo declara explícitamente.
+#  4. Para cada campo salarial añade `fuente:` con página + tabla para poder
+#     verificar más adelante.
+#  5. Solo 3-5 categorías en `categorias_criticas` (una alta, una media,
+#     una baja, una con complementos). NO transcribas las 40. Los
+#     `agregados.num_categorias_total` mide el total sin transcribirlo.
+#
+# Validar en cualquier momento:
+#   cd indexer && deno task golden:check
+#
+# Construir todos los expected.json a partir de los .yaml:
+#   cd indexer && deno task golden:build
+# =============================================================================
+
+metadatos:
+  nombre: ""                        # ej. "XIX Convenio Colectivo de Consultoría TIC"
+  codigo_regcon: ""                 # ej. "99001355011983" (código completo del registro)
+  codigo_familia: null              # null si el PDF no lo declara. Si sí, el mismo string.
+  ambito_geografico: estatal        # estatal | autonomico | provincial | empresa
+  ambito_funcional: ""              # ej. "consultoría TIC", "hostelería", "grandes almacenes"
+  vigente_desde: "AAAA-MM-DD"       # fecha de entrada en vigor
+  vigente_hasta: null               # null si es indefinido, si no "AAAA-MM-DD"
+  es_version_actual: true           # false si es una versión histórica superada
+  anos_publicados: [2025, 2026, 2027]  # años con tablas salariales en el PDF
+  num_pagas: 14
+
+jornada:
+  horas_semanales: 40               # borrar si el PDF solo da anuales
+  horas_anuales: 1750               # borrar si el PDF solo da semanales
+  distribucion: ""                  # ej. "L-V con jornada intensiva en verano"
+
+vacaciones:
+  dias_naturales: 30                # borrar si el PDF usa laborables
+  # dias_laborables: 22             # descomentar si aplica
+  observaciones: ""                 # ej. "no computa 25/12 ni 1/1"
+
+# ─── OPCIONALES (borra la sección completa si el convenio no lo declara) ────
+
+horas_extra:
+  limite_anual: 80
+  incremento_pct: 75                # 75 = 75% sobre hora ordinaria
+  compensacion: retribucion         # retribucion | descanso | ambas
+
+periodo_prueba:
+  meses_tecnicos: 6                 # técnicos titulados
+  meses_cualificados: 3
+  meses_resto: 1
+
+# ─── Agregados: SIEMPRE obligatorios ────────────────────────────────────────
+# Estos números miden si el indexer detectó bien el TAMAÑO del convenio
+# sin obligarte a transcribir todo.
+
+agregados:
+  num_categorias_total: 0           # cuenta todas las categorías del convenio
+  num_areas_funcionales: 0          # ej. "Area 1", "Area 2", "Area 3" → 3
+  num_grupos_profesionales: 0       # ej. Grupo A, B, C → 3
+  tiene_complementos: true
+  tiene_pluses_transporte: false
+  tiene_dietas: true
+
+# ─── Subset crítico: 3-5 categorías representativas ──────────────────────────
+# Escoge una del rango alto (más cualificada), una media, una baja, y
+# opcionalmente una con complementos raros o multi-año interesante.
+
+categorias_criticas:
+  - nombre: ""                      # ej. "Area 1 Grupo A Nivel 1"
+    grupo: ""                       # ej. "A"
+    nivel: ""                       # ej. "1"
+    area_funcional: ""              # ej. "Area 1"
+    importes:
+      - ano: 2025
+        unidad: anual               # anual | mensual | diario | hora
+        valor: 0.00
+        concepto: salario_base
+        fuente: "pág. X, tabla Y"
+      - ano: 2026
+        unidad: anual
+        valor: 0.00
+        concepto: salario_base
+        fuente: "pág. X, tabla Y"
+
+  - nombre: ""                      # categoría media
+    importes:
+      - ano: 2025
+        unidad: anual
+        valor: 0.00
+        concepto: salario_base
+
+  - nombre: ""                      # categoría baja
+    importes:
+      - ano: 2025
+        unidad: anual
+        valor: 0.00
+        concepto: salario_base
+
+# ─── Notas libres del transcriptor (opcional) ────────────────────────────────
+
+notas:
+  - "PDF de X páginas."
+  - "Tabla salarial en anexo I."
+  - "Ambigüedades detectadas o decisiones tomadas al transcribir."
