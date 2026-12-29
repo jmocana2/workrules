@@ -1,7 +1,7 @@
 # ADR-001: n8n como RAG Indexer
 
 **Fecha:** Enero 2026
-**Estado:** Aceptado
+**Estado:** Deprecado. Reemplazado por [ADR-004](./004-catalogo-bajo-demanda-sin-rag.md); el MVP lo sigue usando hasta que haya sustituto
 **Decisores:** Solo-dev
 
 ---

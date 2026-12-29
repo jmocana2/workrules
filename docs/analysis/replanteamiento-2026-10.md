@@ -1,7 +1,7 @@
 # Replanteamiento de WorkRules — octubre 2026
 
 **Fecha:** 2026-10-30
-**Estado:** Propuesta para revisión. No hay código asociado todavía.
+**Estado:** Propuesta para revisión. No hay código asociado todavía. El paso 3 de la hoja de ruta (indexer) queda condicionado a la prueba de [ADR-004](../adr/004-catalogo-bajo-demanda-sin-rag.md) (diciembre de 2026).
 **Documentos relacionados:**
 - [`dominio-convenios.md`](./dominio-convenios.md) — diseño del dominio (convenio, publicaciones, tablas), primer paso de esta hoja de ruta.
 - [`indexer-refactor-analysis.md`](./indexer-refactor-analysis.md) — análisis del refactor del indexer (agosto 2026). Sus decisiones de runtime (Deno), ubicación (`indexer/`) y "sin framework" se mantienen; las de modelo, coste, `codigo_familia` y pipeline quedan revisadas aquí.

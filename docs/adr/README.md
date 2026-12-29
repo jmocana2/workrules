@@ -19,9 +19,10 @@ Un ADR captura una decisión arquitectónica significativa junto con:
 
 | ID | Título | Estado | Fecha |
 |----|--------|--------|-------|
-| [ADR-001](./001-n8n-rag-indexer.md) | n8n como RAG Indexer | Aceptado | Enero 2026 |
+| [ADR-001](./001-n8n-rag-indexer.md) | n8n como RAG Indexer | Deprecado (reemplazado por ADR-004) | Enero 2026 |
 | [ADR-002](./002-deno-edge-functions-retriever.md) | Deno + Edge Functions como Retriever | Aceptado | Enero 2026 |
 | [ADR-003](./003-supabase-plataforma.md) | Supabase como Plataforma BaaS | Aceptado | Enero 2026 |
+| [ADR-004](./004-catalogo-bajo-demanda-sin-rag.md) | Catálogo y documentos bajo demanda, sin RAG | Aceptado, sin implementar | Diciembre 2026 |
 
 ---
 
@@ -102,6 +103,8 @@ Un ADR captura una decisión arquitectónica significativa junto con:
 ---
 
 ## Resumen de Arquitectura
+
+> Muestra el MVP en uso. [ADR-004](./004-catalogo-bajo-demanda-sin-rag.md) cambia la parte de indexado, aún sin implementar.
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
